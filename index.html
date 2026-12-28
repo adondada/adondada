@@ -2,7 +2,8 @@
 <html lang="en" data-mode="own">
 <head>
 <meta charset="utf-8">
-<script>if(location.protocol==='http:'&&/^(www\.)?0sn\.us$/.test(location.hostname))location.replace('https://0sn.us'+location.pathname+location.search+location.hash)</script>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-0iHm/JoSrhhEfF8rjYCpULs/5XtmZWaqAwD/ux0c7aI='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://discord.com https://cdn.discordapp.com https://api.lanyard.rest https://abacus.jasoncameron.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
+<script id="hop">if(location.protocol==='http:'&&location.hostname==="0sn.us")location.replace('https:'+location.href.slice(5))</script>
 <title>adondada</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#4d0918">
@@ -11,7 +12,7 @@
 <meta property="og:description" content="✝️ Ｇｏｄ ｆｉｒｓｔ ✝️">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://0sn.us">
-<meta property="og:image" content="https://0sn.us/media/preview.jpg">
+<meta property="og:image" content="https://0sn.us/media/preview.jpg?v=6">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -389,7 +390,7 @@ input[type=range].sl{-webkit-appearance:none;appearance:none;display:block;width
 #box .x{right:16px;top:14px}#box .a{left:16px;bottom:14px}#box .z{right:16px;bottom:14px}
 #toast{position:fixed;z-index:60;left:calc((100vw - var(--panelw))/2);bottom:104px;transform:translate(-50%,20px);max-width:min(440px,calc(100vw - 32px));padding:12px 18px;border-radius:14px;background:var(--ink);color:var(--house);font-weight:600;line-height:1.35;box-shadow:0 12px 34px rgba(0,0,0,.4);opacity:0;pointer-events:none;transition:.22s}
 #toast.on{opacity:1;transform:translate(-50%,0)}
-#edit{position:fixed;z-index:12;right:14px;top:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 17px;border-radius:99px;background:var(--ink);color:var(--house);font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+#edit{text-decoration:none;position:fixed;z-index:12;right:14px;top:14px;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 17px;border-radius:99px;background:var(--ink);color:var(--house);font-weight:700;box-shadow:0 6px 20px rgba(0,0,0,.35)}
 #edit em{width:9px;height:9px;border-radius:50%;background:var(--acc)}
 
 @media(max-width:640px){
@@ -421,7 +422,7 @@ input[type=range].sl{-webkit-appearance:none;appearance:none;display:block;width
 <button id="gate" hidden></button>
 <dialog id="box" aria-label="Photo"><div class="v"></div><p></p><button class="x" aria-label="Close"></button><button class="a" aria-label="Previous photo"></button><button class="z" aria-label="Next photo"></button></dialog>
 <div id="toast" role="status"></div>
-<script type="application/json" id="data">{"v":1,"rev":5,"domain":"https://0sn.us","profile":{"name":"adondada","fx":"sign","avatar":{"f":"media/01-file.webp","t":"image/webp"},"shape":"arch","type":true,"place":"Greece","views":true,"bio":["✝️ Ｇｏｄ ｆｉｒｓｔ ✝️"," ℳ𝒶𝓇𝓇𝒾ℯ𝒹... 𝓉ℴ 𝓉𝒽𝒾𝓈 ℊ𝒶𝓂ℯ ","❶❸❸❼ ⑨①①⑨"],"badges":[{"id":"g1","icon":"pad","label":"Game dev"},{"id":"g2","icon":"spark","label":"AI builder"},{"id":"g3","icon":"moon","label":"Night shift"}],"discord":{"on":true,"name":"alternativehacker","note":"Tap to copy my Discord","id":"1120679875641098280","avatar":null}},"socials":[{"id":"s1","k":"tiktok","v":"https://tiktok.com/@alternativehacker"},{"id":"s2","k":"instagram","v":"https://instagram.com/ad0nd4da"},{"id":"s3","k":"x","v":"https://x.com/ad0ndada"},{"id":"s4","k":"github","v":"https://github.com/adondada"},{"id":"s5","k":"discord","v":"alternativehacker"},{"id":"s6","k":"roblox","v":"https://snu.to/launchfarm","label":"My Roblox game"}],"blocks":[{"id":"b1","type":"link","title":"My site","url":"https://adondada.com"},{"id":"b2","type":"link","title":"GitHub","url":"https://github.com/adondada"},{"id":"b3","type":"link","title":"TikTok","url":"https://tiktok.com/@alternativehacker"},{"id":"b4","type":"feature","title":"Launch for Your Farm","text":"Sit in the slingshot, hit the green, bring your catch home to the farm.","tag":"Roblox game","button":"Play on Roblox","url":"https://snu.to/launchfarm","img":{"f":"media/02-file.webp","t":"image/webp"},"size_h":"","pos":""},{"id":"b5","type":"project","title":"Invisib AI","text":"An AI workspace, not another chatbot.","img":{"art":"docs"},"logo":{"art":"eyes"},"chips":[{"id":"c1","label":"Quick Search"},{"id":"c2","label":"Project Mode"},{"id":"c3","label":"Intel Mode"}],"buttons":[{"id":"u1","label":"Open Invisib","url":"https://invisib.app"}]},{"id":"b6","type":"count","half":true,"title":"New year in","at":1798754400000,"yearly":true,"done":"Happy new year"},{"id":"b7","type":"copy","half":true,"title":"Add me on Discord","value":"alternativehacker","pull":"none"}],"music":{"show":true,"autoplay":true,"shuffle":true,"volume":60,"tracks":[{"id":"t1","title":"Rooftop","artist":"","cover":{"art":"disc"},"src":{"synth":1}}]},"look":{"skin":"cherry","shape":"building","bg":{"mode":"media","media":{"f":"media/03-file.mp4","t":"video/mp4"},"dim":30,"blur":0,"color":"#1c050d"},"fontD":"Sofia Sans Extra Condensed","fontB":"Commissioner","acc":"","ink":"","card":"","house":"","card_style":"solid","wall":53,"blur":6,"radius":20,"width":720,"links":"left","socColor":"plain","socSize":27},"fx":{"gate":"bell","say":"Press to come in","buzz":true,"weather":"snow","amount":34,"react":true,"tilt":true,"cursor":null,"title":true},"foot":"You've reached the street.","at":1798471181382}</script>
+<script type="application/json" id="data">{"v":1,"rev":6,"domain":"https://0sn.us","profile":{"name":"adondada","fx":"sign","avatar":{"f":"media/01-file.webp","t":"image/webp"},"shape":"arch","type":true,"place":"Greece","views":true,"bio":["✝️ Ｇｏｄ ｆｉｒｓｔ ✝️"," ℳ𝒶𝓇𝓇𝒾ℯ𝒹... 𝓉ℴ 𝓉𝒽𝒾𝓈 ℊ𝒶𝓂ℯ ","❶❸❸❼ ⑨①①⑨"],"badges":[{"id":"g1","icon":"pad","label":"Game dev"},{"id":"g2","icon":"spark","label":"AI builder"},{"id":"g3","icon":"moon","label":"Night shift"}],"discord":{"on":true,"name":"alternativehacker","note":"Tap to copy my Discord","id":"1120679875641098280","avatar":null,"live":"server","guild":""}},"socials":[{"id":"s1","k":"tiktok","v":"https://tiktok.com/@alternativehacker"},{"id":"s2","k":"instagram","v":"https://instagram.com/ad0nd4da"},{"id":"s3","k":"x","v":"https://x.com/ad0ndada"},{"id":"s4","k":"github","v":"https://github.com/adondada"},{"id":"s5","k":"discord","v":"alternativehacker"},{"id":"s6","k":"roblox","v":"https://snu.to/launchfarm","label":"My Roblox game"}],"blocks":[{"id":"b1","type":"link","title":"My site","url":"https://adondada.com"},{"id":"b2","type":"link","title":"GitHub","url":"https://github.com/adondada"},{"id":"b3","type":"link","title":"TikTok","url":"https://tiktok.com/@alternativehacker"},{"id":"b4","type":"feature","title":"Launch for Your Farm","text":"Sit in the slingshot, hit the green, bring your catch home to the farm.","tag":"Roblox game","button":"Play on Roblox","url":"https://snu.to/launchfarm","img":{"f":"media/02-file.webp","t":"image/webp"},"size_h":"","pos":""},{"id":"b5","type":"project","title":"Invisib AI","text":"An AI workspace, not another chatbot.","img":{"art":"docs"},"logo":{"art":"eyes"},"chips":[{"id":"c1","label":"Quick Search"},{"id":"c2","label":"Project Mode"},{"id":"c3","label":"Intel Mode"}],"buttons":[{"id":"u1","label":"Open Invisib","url":"https://invisib.app"}]},{"id":"b6","type":"count","half":true,"title":"New year in","at":1798754400000,"yearly":true,"done":"Happy new year"},{"id":"b7","type":"copy","half":true,"title":"Add me on Discord","value":"alternativehacker","pull":"none"}],"music":{"show":true,"autoplay":true,"shuffle":true,"volume":60,"tracks":[{"id":"t1","title":"Rooftop","artist":"","cover":{"art":"disc"},"src":{"synth":1}}]},"look":{"skin":"cherry","shape":"building","bg":{"mode":"media","media":{"f":"media/03-file.mp4","t":"video/mp4"},"dim":30,"blur":0,"color":"#1c050d"},"fontD":"Sofia Sans Extra Condensed","fontB":"Commissioner","acc":"","ink":"","card":"","house":"","card_style":"solid","wall":53,"blur":6,"radius":20,"width":720,"links":"left","socColor":"plain","socSize":27},"fx":{"gate":"bell","say":"Press to come in","buzz":true,"weather":"snow","amount":34,"react":true,"tilt":true,"cursor":null,"title":true},"foot":"You've reached the street.","at":1798480282469}</script>
 <script id="core">
 /* ------------------------------------------------------------------
    The neighbourhood. One drawing, six skins. Everything here is drawn
@@ -718,8 +719,8 @@ const Bio = (() => {
   const esc = s => String(s ?? '').replace(/[&<>"'`]/g, c => '&#' + c.charCodeAt(0) + ';');
   const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
   const keep = { get(k) { try { return localStorage.getItem(k); } catch { return null; } }, set(k, v) { try { v == null ? localStorage.removeItem(k) : localStorage.setItem(k, v); } catch { /* private mode */ } } };
-  const OWN = document.documentElement.dataset.mode === 'own'; // the copy he hosts himself
   const calm = matchMedia('(prefers-reduced-motion:reduce)'), body = document.body, root = document.documentElement;
+  const OWN = root.dataset.mode === 'own', DESK = 'desk' in root.dataset; // OWN: his own domain. DESK: the control panel's address there, /panel/
   const icon = (n, c = '') => { const d = ICONS[n] || ICONS.globe, f = d[0] === '*'; return `<svg class="i${f ? ' f' : ''} ${c}" viewBox="0 0 24 24" aria-hidden="true"><path d="${f ? d.slice(1) : d}"/></svg>`; };
 
   let site = JSON.parse($('#data').textContent), editing = false;
@@ -730,7 +731,8 @@ const Bio = (() => {
   function nice(u) { try { const a = new URL(link(u)); return a.protocol === 'mailto:' ? a.pathname : (a.hostname.replace(/^www\./, '') + a.pathname.replace(/\/$/, '')); } catch { return ''; } }
   function netOf(u) { const a = link(u); if (!a) return ''; let h = a; try { if (/^http/.test(a)) h = new URL(a).hostname; } catch { return 'site'; } return Object.keys(NET).find(k => NET[k][2].test(h)) || 'site'; }
   const netIcon = k => { const n = NET[k] || NET.site; return n[1] ? `<i class="fa-brands fa-${n[1]}" aria-hidden="true"></i>` : icon(n[4]); };
-  const src = m => !m ? '' : m.a ? '/_blob/' + m.a : m.f || m.d || (m.art ? Art.url(m.art) : '');
+  const local = new Map(); // files picked in the panel that aren't online yet: path to a blob address
+  const src = m => !m ? '' : m.a ? '/_blob/' + m.a : m.f ? local.get(m.f) || (DESK ? '../' : '') + m.f : m.d || (m.art ? Art.url(m.art) : '');
   const isVid = m => /^video\//.test(m?.t || '');
   const pic = (m, alt = '', c = '') => m ? isVid(m) ? `<video class="${c}" src="${esc(src(m))}" muted loop autoplay playsinline></video>` : `<img class="${c}" src="${esc(src(m))}" alt="${esc(alt)}" decoding="async">` : '';
   const out = u => { const a = link(u); return a ? `href="${esc(a)}" target="_blank" rel="noopener"` : ''; };
@@ -782,11 +784,11 @@ const Bio = (() => {
     const bio = (p.bio || []).filter(Boolean);
     if (bio.length) bits.push(p.type === false || calm.matches ? `<div class="bio" data-edit="profile">${bio.map(b => esc(b)).join('<br>')}</div>` : `<div class="bio" data-edit="profile"><span class="vh">${bio.map(esc).join('. ')}</span><span class="ty" aria-hidden="true"></span><span class="car" aria-hidden="true"></span></div>`);
     if (p.place || (OWN && p.views)) bits.push(`<div class="meta" data-edit="profile">${p.place ? `<span>${icon('pin')}${esc(p.place)}</span>` : ''}${OWN && p.views ? `<span id="views" hidden>${icon('eye')}<b></b></span>` : ''}</div>`);
-    if (d.on && (d.name || d.id)) bits.push(`<button class="pres" data-act="copy" data-copy="${esc(d.name)}" data-edit="profile"><span class="face">${d.avatar ? pic(d.avatar) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button>`);
+    if (d.on && (d.name || d.id || d.guild)) bits.push(`<button class="pres" data-act="copy" data-copy="${esc(d.name)}" data-edit="profile"><span class="face">${d.avatar || d.face ? pic(d.avatar || d.face) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button>`);
     if (site.socials?.length) bits.push(`<ul class="soc" data-edit="socials">${site.socials.map(s => { const n = NET[s.k] || NET.site, u = link(s.v), t = s.label || n[0], c = site.look.socColor === 'brand' ? n[3] : site.look.socColor === 'accent' ? 'var(--acc)' : '', i = s.img ? pic(s.img) : netIcon(s.k), st = c ? ` style="--c:${c}"` : ''; return u ? `<a ${out(u)} aria-label="${esc(t)}" data-tip="${esc(t)}"${st}>${i}</a>` : `<button data-act="copy" data-copy="${esc(s.v)}" aria-label="Copy ${esc(t)}: ${esc(s.v)}" data-tip="${esc(s.v || t)}"${st}>${i}</button>`; }).map(q => `<li>${q}</li>`).join('')}</ul>`);
     $('#who').innerHTML = bits.join(''); $('#who').hidden = !bits.length;
     typing(bio);
-    if (OWN) { presence(d.on && d.id); views(p.views); }
+    if (OWN) { presence(d); views(p.views); }
   }
   let typer = 0;
   function typing(list) {
@@ -798,21 +800,29 @@ const Bio = (() => {
       typer = setTimeout(step, wait);
     })();
   }
-  let poll = 0;
-  function presence(id) { // his own domain only: live status through Lanyard
-    clearInterval(poll); if (!id) return;
-    const go = async () => { if (document.hidden) return; try {
-      const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(id))).json(), box = $('.pres'); if (!q || !box) return;
-      const u = q.discord_user || {}, game = (q.activities || []).find(a => a.type === 0), note = (q.activities || []).find(a => a.type === 4), dot = $('.dot', box);
-      dot.hidden = false; dot.className = 'dot ' + q.discord_status; $('b', box).textContent = u.global_name || u.username || site.profile.discord.name; box.dataset.copy = u.username || site.profile.discord.name;
-      $('small', box).textContent = q.spotify ? `Listening to ${q.spotify.song} by ${q.spotify.artist}` : game ? `Playing ${game.name}` : note?.state || { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }[q.discord_status] || site.profile.discord.note || 'Offline';
-      if (u.avatar && !site.profile.discord.avatar) { const f = $('.face', box).firstElementChild, m = new Image; m.src = `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128`; m.alt = ''; m.onload = () => f.replaceWith(m); }
-    } catch { /* offline: the card keeps his own text */ } };
-    go(); poll = setInterval(go, 30000);
+  /* ---- live Discord status, on his own domain only ---- */
+  const MOOD = { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }, way = d => d.live ?? (d.guild ? 'server' : d.id ? 'lanyard' : '');
+  async function guild(id) { // a Discord server's public widget: who is online in it, and in which game
+    const r = await fetch(`https://discord.com/api/guilds/${encodeURIComponent(id)}/widget.json`), j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.message || 'no widget'), { code: j.code || r.status }); return j.members || [];
   }
-  async function views(on) { // his own domain only: a free public counter, one hit per visit
-    if (!on) return; const key = location.hostname.replace(/[^\w.-]/g, '') || 'local'; let seen; try { seen = sessionStorage.getItem('seen'); sessionStorage.setItem('seen', 1); } catch { /* fine */ }
-    try { const n = await (await fetch(`https://abacus.jasoncameron.dev/${seen ? 'get' : 'hit'}/${key}/views`)).json(); const v = $('#views'); if (v && n.value) { v.hidden = false; $('b', v).textContent = n.value.toLocaleString(); } } catch { /* no number is better than a fake one */ }
+  const mine = (l, who) => l.find(m => m.username === who) || (l.length === 1 ? l[0] : null);
+  const ASK = {
+    server: async d => { const m = mine(await guild(d.guild), d.who), g = m?.game?.name; return { mood: m?.status || 'offline', name: m?.username || d.who, text: g ? 'Playing ' + g : '', face: m?.avatar_url }; },
+    lanyard: async d => { const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(d.id))).json(); if (!q) return null; const u = q.discord_user || {}, l = q.activities || [], g = l.find(a => a.type === 0); return { mood: q.discord_status, name: u.global_name || u.username, user: u.username, text: q.spotify ? `Listening to ${q.spotify.song} by ${q.spotify.artist}` : g ? 'Playing ' + g.name : l.find(a => a.type === 4)?.state || '', face: u.avatar && `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128` }; }
+  };
+  let poll = 0, ask = null, last = {};
+  function presence(d) {
+    clearInterval(poll); ask = null; const w = d.on && way(d), key = w === 'server' ? d.guild : w === 'lanyard' ? d.id : ''; if (!/^\d{17,20}$/.test(key || '')) return;
+    const wear = q => { const box = $('.pres'), dot = box && $('.dot', box); if (!q || !box) return; dot.hidden = false; dot.className = 'dot ' + q.mood; if (q.name) $('b', box).textContent = q.name; if (q.user) box.dataset.copy = q.user; $('small', box).textContent = q.text || MOOD[q.mood] || d.note || 'Offline'; if (q.face && !d.avatar) { const f = $('.face', box).firstElementChild, m = new Image; m.src = q.face; m.alt = ''; m.onload = () => f.replaceWith(m); } };
+    ask = async () => { if (document.hidden) return; if (last.key === key + d.who && Date.now() - last.at < 25e3) return wear(last.q); try { const q = await ASK[w](d); last = { key: key + d.who, at: Date.now(), q }; if (key === (w === 'server' ? site.profile.discord?.guild : site.profile.discord?.id)) wear(q); } catch { /* no answer: the card keeps his own words */ } };
+    ask(); poll = setInterval(ask, w === 'server' ? 6e4 : 3e4);
+  }
+  document.addEventListener('visibilitychange', () => { document.hidden || ask?.(); });
+  let count = 0;
+  async function views(on) { // his own domain only: a free public counter, one hit per visit and none from the panel
+    if (!on) return; const show = () => { const v = $('#views'); if (v && count) { v.hidden = false; $('b', v).textContent = count.toLocaleString(); } }; if (count) return show();
+    const key = location.hostname.replace(/[^\w.-]/g, '') || 'local'; let seen = DESK; try { seen ||= sessionStorage.getItem('seen'); DESK || sessionStorage.setItem('seen', 1); } catch { /* fine */ }
+    try { const n = await (await fetch(`https://abacus.jasoncameron.dev/${seen ? 'get' : 'hit'}/${key}/views`)).json(); count = +n.value || 0; show(); } catch { /* no number is better than a fake one */ }
   }
 
   /* ---- widgets ---- */
@@ -886,7 +896,7 @@ const Bio = (() => {
   const parts = { look, top, who, blocks, end, fit, player: () => Player.draw(), fx: () => Fx.set() };
   function draw(...p) { if (!p.length) p = ['look', 'top', 'who', 'blocks', 'end', 'player', 'fx']; for (const q of p) { if (q.startsWith('block:')) block(q.slice(6)); else parts[q]?.(); } }
 
-  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, calm, live, VIEW,
+  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way, guild, mine,
     get site() { return site; }, set site(v) { site = v; }, get editing() { return editing; }, set editing(v) { editing = v; } };
 })();
 
@@ -956,7 +966,7 @@ const Player = (() => {
   const bytes = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
   function file(s) { // a playable address for any track
     if (!s) return Promise.reject(new Error('empty')); const id = s.synth ? 'demo' : s.a || s.f || s.d.slice(-80); if (files.has(id)) return files.get(id);
-    const j = (async () => { if (s.synth) return URL.createObjectURL(demo()); if (s.a && s.pack) { const r = await fetch('/_blob/' + s.a); if (!r.ok) throw new Error('missing'); const f = await r.json(); return URL.createObjectURL(new Blob([bytes(f.b64)], { type: f.type })); } if (s.d) { const [h, b] = s.d.split(','); return URL.createObjectURL(new Blob([bytes(b)], { type: h.slice(5).split(';')[0] })); } return s.a ? '/_blob/' + s.a : s.f; })();
+    const j = (async () => { if (s.synth) return URL.createObjectURL(demo()); if (s.a && s.pack) { const r = await fetch('/_blob/' + s.a); if (!r.ok) throw new Error('missing'); const f = await r.json(); return URL.createObjectURL(new Blob([bytes(f.b64)], { type: f.type })); } if (s.d) { const [h, b] = s.d.split(','); return URL.createObjectURL(new Blob([bytes(b)], { type: h.slice(5).split(';')[0] })); } return Bio.src(s); })();
     files.set(id, j); j.catch(() => files.delete(id)); return j;
   }
   function wire() { // the analyser needs one tap from the visitor before it may run
@@ -999,7 +1009,7 @@ const Player = (() => {
   document.addEventListener('click', e => { if (!e.target.closest('.vol')) $('.vol.open')?.classList.remove('open'); });
 
   let shown = '';
-  function draw() { const l = tracks(), id = JSON.stringify(l.map(t => [t.id, t.src?.a || t.src?.d?.length || t.src?.synth])); if (cur >= l.length) cur = 0; if (id !== shown) { const same = shown && ready && l[cur] && files.has(l[cur].src?.synth ? 'demo' : l[cur].src?.a); shown = id; if (!same) { au.pause(); ready = ''; face(); if (l.length && !Bio.editing) (window.requestIdleCallback || setTimeout)(() => load(cur, wants)); return; } } face(); }
+  function draw() { const l = tracks(), id = JSON.stringify(l.map(t => [t.id, t.src?.a || t.src?.f || t.src?.d?.length || t.src?.synth])); if (cur >= l.length) cur = 0; if (id !== shown) { const same = shown && ready && l[cur] && files.has(l[cur].src?.synth ? 'demo' : l[cur].src?.a || l[cur].src?.f); shown = id; if (!same) { au.pause(); ready = ''; face(); if (l.length && !Bio.editing) (window.requestIdleCallback || setTimeout)(() => load(cur, wants)); return; } } face(); }
   function levels() { // 24 bands from bass to treble, 0…1, plus the kick
     const on = !au.paused && an; if (on) an.getByteFrequencyData(bins); let low = 0;
     for (let i = 0; i < 24; i++) { let v = 0; if (on) { const a = Math.floor(2 + 2.05 ** (i * .37)), b = Math.max(a + 1, Math.floor(2 + 2.05 ** ((i + 1) * .37))); for (let j = a; j < b && j < bins.length; j++) v = Math.max(v, bins[j]); v = clamp((v / 255 - .18 + i * .006) * 1.32, 0, 1); } lv[i] += (v - lv[i]) * (v > lv[i] ? .6 : .2); if (i < 4) low += lv[i]; }
@@ -1053,7 +1063,7 @@ const Gate = (() => {
 
 /* ---- one loop for everything ---- */
 {
-  const { $, OWN, calm } = Bio; let last = 0, slow = 0, tick = 0; const bars = new Float32Array(48);
+  const { $, OWN, DESK, calm } = Bio; let last = 0, slow = 0, tick = 0; const bars = new Float32Array(48);
   function ring(lv, on) {
     const cv = $('.ava canvas'); if (!cv) return; const c = cv.getContext('2d'), S = 432, m = S / 2, r0 = 146, s = getComputedStyle(document.documentElement), ink = s.getPropertyValue('--sign').trim() || '#fff', acc = s.getPropertyValue('--acc').trim() || '#f55', round = document.documentElement.dataset.ava !== 'arch'; c.clearRect(0, 0, S, S); if (!round) return;
     if (document.documentElement.dataset.ava === 'round') return;
@@ -1070,10 +1080,11 @@ const Gate = (() => {
   $('#grid').addEventListener('pointermove', e => { if (e.pointerType !== 'mouse' || calm.matches || !document.body.classList.contains('tilt')) return; const b = e.target.closest('.feature,.listen,.project'); if (!b) return; const r = b.getBoundingClientRect(); b.style.transform = `perspective(1100px) rotateX(${((e.clientY - r.top) / r.height - .5) * -3.2}deg) rotateY(${((e.clientX - r.left) / r.width - .5) * 4.2}deg)`; });
   $('#grid').addEventListener('pointerout', e => { const b = e.target.closest('.feature,.listen,.project'); if (b && !b.contains(e.relatedTarget)) b.style.transform = ''; });
   addEventListener('resize', () => Bio.draw('fit'));
-  if (OWN && Bio.site.fx?.title !== false && !calm.matches) { const n = '@' + (Bio.site.profile.name || 'me'); let i = n.length, d = -1; setInterval(() => { i += d; if (i <= 1) d = 1; if (i >= n.length + 6) d = -1; document.title = n.slice(0, Math.max(1, i)); }, 330); }
+  if (OWN && !DESK && Bio.site.fx?.title !== false && !calm.matches) { const n = '@' + (Bio.site.profile.name || 'me'); let i = n.length, d = -1; setInterval(() => { i += d; if (i <= 1) d = 1; if (i >= n.length + 6) d = -1; document.title = n.slice(0, Math.max(1, i)); }, 330); }
   const fa = document.createElement('link'); fa.rel = 'stylesheet'; fa.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css';
   for (const [c, i] of [['x', 'x'], ['a', 'left'], ['z', 'right']]) $(`#box .${c}`).innerHTML = Bio.icon(i);
-  Bio.draw(); Gate.build(); document.head.append(fa); requestAnimationFrame(frame);
+  if (OWN && !DESK && Bio.keep.get('panel-key')) { const a = document.createElement('a'); a.id = 'edit'; a.href = 'panel/'; a.innerHTML = Bio.icon('wrench') + 'Edit page'; $('#stage').append(a); } // only on a device that holds the key
+  Bio.draw(); DESK ? Gate.enter(true) : Gate.build(); document.head.append(fa); requestAnimationFrame(frame);
 }
 </script>
 </body>

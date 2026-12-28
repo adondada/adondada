@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 9,
+ "rev": 10,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -111,7 +111,7 @@
    "id": "b3",
    "type": "link",
    "title": "TikTok",
-   "url": "https://tiktok.com/@alternativehacker"
+   "url": "https://tiktok.com/@0snus"
   },
   {
    "id": "b5",
@@ -302,5 +302,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798485217205
+ "at": 1798486006719
 }

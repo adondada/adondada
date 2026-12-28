@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 7,
+ "rev": 8,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -41,7 +41,7 @@
    "note": "Tap to copy my Discord",
    "id": "1120679875641098280",
    "avatar": null,
-   "live": "server",
+   "live": "bot",
    "guild": ""
   }
  },
@@ -255,10 +255,14 @@
   "say": "Press to come in",
   "buzz": true,
   "weather": "snow",
-  "amount": 34,
+  "amount": 67,
   "react": true,
   "tilt": true,
-  "cursor": null,
+  "cursor": {
+   "d": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB30lEQVR4AeyUS0oDQRRFE7/4QyHgQHAb7sKpm3QhrsKZI1FQEUVR4zlNP0lip6tfJzoQw7upT9/36tat6l4ZlH9jKGKDVqzSLi1KAsb8BoIVX8A+2AJLE1ESwFpTccToAOgEzeKRFXDIkgrYpl1KZAXssqpH8OMOeOkE602FZx8YTj3pOWhygDs3jos3W/aciQugA+u0illIyKQACwnqNgfKQtglDN8KjySEMJUPBWi1+CB9E3QKxUC8Awu9mgqodlUXfKbgV9Rz1XiyX03wV89d0x0BL6dHQrd7VAKCXheM4dy2gRevp3djbl7TAwUM+TU9y8zpQK/vgwJcaBQiGnbn8xK0X/RywOJTZ+9EEp59IJUaDryStRcu0P+1CAHvrJh2oRZ8Rq6vsLAOw+4RAswweacu6jgDP0pCJzN5g0kBJlrENgM/Yk8kBOh2j1kBnV2onQr7PT6xsANKz7og38WFG7BGZ8w6YGJVxB22QSLw4oX1tkzlokmAFdb4OwYn4LQF7v6R5+4+bT953y6hc0IXLHrP4KYAOXLNgZqLeQ5YRUtv6VwVIEcutHy0CdDSB0qWHJAjF2o+2gRo6RslPec2yJELNR9tAqzmR6YL5PZCSUCvopmkfwF/34HSffgEAAD//+vjeMsAAAAGSURBVAMAk3WdQY6ZCs4AAAAASUVORK5CYII=",
+   "t": "image/png",
+   "n": "cursor.cur"
+  },
   "title": true
  },
  "foot": "You've reached the street.",
@@ -284,5 +288,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798480879632
+ "at": 1798484976607
 }

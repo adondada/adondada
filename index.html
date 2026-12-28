@@ -2,7 +2,7 @@
 <html lang="en" data-mode="own">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-0iHm/JoSrhhEfF8rjYCpULs/5XtmZWaqAwD/ux0c7aI='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://discord.com https://cdn.discordapp.com https://api.lanyard.rest https://abacus.jasoncameron.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-hq6SW/yZx2NyRFzRPH4VLb9kvTnD8lUdmha07fIrNXk='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://i.scdn.co; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://api.lanyard.rest https://abacus.jasoncameron.dev https://0sn-door.adondada.workers.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
 <script id="hop">if(location.protocol==='http:'&&location.hostname==="0sn.us")location.replace('https:'+location.href.slice(5))</script>
 <title>adondada</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -12,7 +12,7 @@
 <meta property="og:description" content="✝️ Ｇｏｄ ｆｉｒｓｔ ✝️">
 <meta property="og:type" content="profile">
 <meta property="og:url" content="https://0sn.us">
-<meta property="og:image" content="https://0sn.us/media/preview.jpg?v=7">
+<meta property="og:image" content="https://0sn.us/media/preview.jpg?v=8">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon.png">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -113,14 +113,30 @@ ul{list-style:none}
 .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;color:var(--mute)}
 .meta span{display:inline-flex;align-items:center;gap:6px}
 .meta .i{color:var(--acc)}
-.pres{display:flex;align-items:center;gap:13px;width:min(100%,400px);padding:11px 14px 11px 11px;border-radius:var(--r);background:var(--card);text-align:left;text-decoration:none}
+.pres{width:min(100%,420px);border-radius:var(--r);background:var(--card);text-align:left;overflow:hidden}
+.me2{display:flex;align-items:center;gap:13px;width:100%;padding:11px 14px 11px 11px;border-radius:var(--r)}
+.me2:focus-visible,.pres a:focus-visible{outline-offset:-3px}
 .pres .face{position:relative;flex:none;width:54px;height:54px}
-.pres .face>*:first-child{width:54px;height:54px;border-radius:50%;object-fit:cover;background:var(--card2);display:grid;place-items:center;font-size:25px}
+.pres .face>:first-child{width:54px;height:54px;border-radius:50%;object-fit:cover;background:var(--card2);display:grid;place-items:center;font-size:25px}
+.pres .frame{position:absolute;inset:-5px;width:64px;height:64px;max-width:none;pointer-events:none}
 .pres .dot{position:absolute;right:-1px;bottom:-1px;width:17px;height:17px;border-radius:50%;border:3.5px solid var(--card);background:#8b8f98}
 .dot.online{background:#2fb36a}.dot.idle{background:#f0a72e}.dot.dnd{background:#ea4247}
-.pres b{display:block;font-weight:700;line-height:1.25}
-.pres small{display:block;font-size:14.5px;line-height:1.35;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
-.pres .i{margin-left:auto;color:var(--mute)}
+.me2>span:nth-child(2){min-width:0;flex:1}
+.pres b{display:block;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.pres small{display:block;font-size:14.5px;line-height:1.35;color:var(--mute);overflow-wrap:anywhere}
+.me2 small img{display:inline-block;width:1.25em;height:1.25em;object-fit:contain;vertical-align:-.25em}
+.me2 .i{color:var(--mute)}
+.acts2{display:grid;gap:9px;padding:0 11px 11px}
+.do{display:flex;align-items:center;gap:13px;padding:9px;border-radius:max(6px,calc(var(--r) - 8px));background:var(--card2);color:inherit;text-decoration:none}
+a.do:hover b{text-decoration:underline;text-underline-offset:3px}
+.do .art{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:8px;overflow:hidden;background:var(--card);color:var(--mute);font-size:24px}
+.do .art img{width:100%;height:100%;object-fit:cover}
+.do .tx{flex:1;min-width:0}
+.do em{display:block;font-style:normal;font-size:13px;line-height:1.3;color:var(--acc);font-weight:700}
+.do b,.do small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;overflow-wrap:normal}
+.do small{font-size:14px}
+i.run{display:block;height:4px;margin-top:7px;border-radius:9px;background:var(--line);overflow:hidden}
+i.run i{display:block;height:100%;width:0;border-radius:9px;background:var(--acc)}
 .soc{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2px;margin-top:2px}
 .soc li{display:grid}
 .soc li>*{position:relative;display:grid;place-items:center;width:calc(var(--socs,27px) + 24px);height:calc(var(--socs,27px) + 24px);border-radius:14px;font-size:var(--socs,27px);text-decoration:none;color:var(--c,var(--ink));transition:transform .18s,background .18s}
@@ -422,7 +438,7 @@ input[type=range].sl{-webkit-appearance:none;appearance:none;display:block;width
 <button id="gate" hidden></button>
 <dialog id="box" aria-label="Photo"><div class="v"></div><p></p><button class="x" aria-label="Close"></button><button class="a" aria-label="Previous photo"></button><button class="z" aria-label="Next photo"></button></dialog>
 <div id="toast" role="status"></div>
-<script type="application/json" id="data">{"v":1,"rev":7,"domain":"https://0sn.us","profile":{"name":"adondada","fx":"sign","avatar":{"f":"media/01-file.webp","t":"image/webp"},"shape":"arch","type":true,"place":"Greece","views":true,"bio":["✝️ Ｇｏｄ ｆｉｒｓｔ ✝️"," ℳ𝒶𝓇𝓇𝒾ℯ𝒹... 𝓉ℴ 𝓉𝒽𝒾𝓈 ℊ𝒶𝓂ℯ ","❶❸❸❼ ⑨①①⑨"],"badges":[{"id":"g1","icon":"pad","label":"Game dev"},{"id":"g2","icon":"spark","label":"AI builder"},{"id":"g3","icon":"moon","label":"Night shift"}],"discord":{"on":true,"name":"alternativehacker","note":"Tap to copy my Discord","id":"1120679875641098280","avatar":null,"live":"server","guild":""}},"socials":[{"id":"s1","k":"tiktok","v":"https://tiktok.com/@alternativehacker"},{"id":"s2","k":"instagram","v":"https://instagram.com/ad0nd4da"},{"id":"s3","k":"x","v":"https://x.com/ad0ndada"},{"id":"s4","k":"github","v":"https://github.com/adondada"},{"id":"s5","k":"discord","v":"alternativehacker"},{"id":"s6","k":"roblox","v":"https://snu.to/launchfarm","label":"My Roblox game"}],"blocks":[{"id":"b1","type":"link","title":"My site","url":"https://adondada.com"},{"id":"b2","type":"link","title":"GitHub","url":"https://github.com/adondada"},{"id":"b3","type":"link","title":"TikTok","url":"https://tiktok.com/@alternativehacker"},{"id":"b4","type":"feature","title":"Launch for Your Farm","text":"Sit in the slingshot, hit the green, bring your catch home to the farm.","tag":"Roblox game","button":"Play on Roblox","url":"https://snu.to/launchfarm","img":{"f":"media/02-file.webp","t":"image/webp"},"size_h":"","pos":""},{"id":"b5","type":"project","title":"Invisib AI","text":"An AI workspace, not another chatbot.","img":{"art":"docs"},"logo":{"art":"eyes"},"chips":[{"id":"c1","label":"Quick Search"},{"id":"c2","label":"Project Mode"},{"id":"c3","label":"Intel Mode"}],"buttons":[{"id":"u1","label":"Open Invisib","url":"https://invisib.app"}]},{"id":"b6","type":"count","half":true,"title":"New year in","at":1798754400000,"yearly":true,"done":"Happy new year"},{"id":"b7","type":"copy","half":true,"title":"Add me on Discord","value":"alternativehacker","pull":"none"}],"music":{"show":true,"autoplay":true,"shuffle":true,"volume":60,"tracks":[{"id":"t1","title":"Astynomia","artist":"ATC Nico, Ggreco","cover":{"f":"media/634f3777335e.webp","t":"image/webp"},"src":{"f":"media/8377076dcfb7.mp3","t":"audio/mpeg"}}]},"look":{"skin":"cherry","shape":"building","bg":{"mode":"media","media":{"f":"media/03-file.mp4","t":"video/mp4"},"dim":30,"blur":0,"color":"#1c050d"},"fontD":"Sofia Sans Extra Condensed","fontB":"Commissioner","acc":"","ink":"","card":"","house":"","card_style":"solid","wall":53,"blur":6,"radius":20,"width":720,"links":"left","socColor":"plain","socSize":27},"fx":{"gate":"bell","say":"Press to come in","buzz":true,"weather":"snow","amount":34,"react":true,"tilt":true,"cursor":null,"title":true},"foot":"You've reached the street.","at":1798480879632}</script>
+<script type="application/json" id="data">{"v":1,"rev":8,"domain":"https://0sn.us","profile":{"name":"adondada","fx":"sign","avatar":{"f":"media/01-file.webp","t":"image/webp"},"shape":"arch","type":true,"place":"Greece","views":true,"bio":["✝️ Ｇｏｄ ｆｉｒｓｔ ✝️"," ℳ𝒶𝓇𝓇𝒾ℯ𝒹... 𝓉ℴ 𝓉𝒽𝒾𝓈 ℊ𝒶𝓂ℯ ","❶❸❸❼ ⑨①①⑨"],"badges":[{"id":"g1","icon":"pad","label":"Game dev"},{"id":"g2","icon":"spark","label":"AI builder"},{"id":"g3","icon":"moon","label":"Night shift"}],"discord":{"on":true,"name":"alternativehacker","note":"Tap to copy my Discord","id":"1120679875641098280","avatar":null,"live":"bot","guild":"","door":"https://0sn-door.adondada.workers.dev"}},"socials":[{"id":"s1","k":"tiktok","v":"https://tiktok.com/@alternativehacker"},{"id":"s2","k":"instagram","v":"https://instagram.com/ad0nd4da"},{"id":"s3","k":"x","v":"https://x.com/ad0ndada"},{"id":"s4","k":"github","v":"https://github.com/adondada"},{"id":"s5","k":"discord","v":"alternativehacker"},{"id":"s6","k":"roblox","v":"https://snu.to/launchfarm","label":"My Roblox game"}],"blocks":[{"id":"b1","type":"link","title":"My site","url":"https://adondada.com"},{"id":"b2","type":"link","title":"GitHub","url":"https://github.com/adondada"},{"id":"b3","type":"link","title":"TikTok","url":"https://tiktok.com/@alternativehacker"},{"id":"b4","type":"feature","title":"Launch for Your Farm","text":"Sit in the slingshot, hit the green, bring your catch home to the farm.","tag":"Roblox game","button":"Play on Roblox","url":"https://snu.to/launchfarm","img":{"f":"media/02-file.webp","t":"image/webp"},"size_h":"","pos":""},{"id":"b5","type":"project","title":"Invisib AI","text":"An AI workspace, not another chatbot.","img":{"art":"docs"},"logo":{"art":"eyes"},"chips":[{"id":"c1","label":"Quick Search"},{"id":"c2","label":"Project Mode"},{"id":"c3","label":"Intel Mode"}],"buttons":[{"id":"u1","label":"Open Invisib","url":"https://invisib.app"}]},{"id":"b6","type":"count","half":true,"title":"New year in","at":1798754400000,"yearly":true,"done":"Happy new year"},{"id":"b7","type":"copy","half":true,"title":"Add me on Discord","value":"alternativehacker","pull":"none"}],"music":{"show":true,"autoplay":true,"shuffle":true,"volume":60,"tracks":[{"id":"t1","title":"Astynomia","artist":"ATC Nico, Ggreco","cover":{"f":"media/634f3777335e.webp","t":"image/webp"},"src":{"f":"media/8377076dcfb7.mp3","t":"audio/mpeg"}}]},"look":{"skin":"cherry","shape":"building","bg":{"mode":"media","media":{"f":"media/03-file.mp4","t":"video/mp4"},"dim":30,"blur":0,"color":"#1c050d"},"fontD":"Sofia Sans Extra Condensed","fontB":"Commissioner","acc":"","ink":"","card":"","house":"","card_style":"solid","wall":53,"blur":6,"radius":20,"width":720,"links":"left","socColor":"plain","socSize":27},"fx":{"gate":"bell","say":"Press to come in","buzz":true,"weather":"snow","amount":67,"react":true,"tilt":true,"cursor":{"d":"data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAB30lEQVR4AeyUS0oDQRRFE7/4QyHgQHAb7sKpm3QhrsKZI1FQEUVR4zlNP0lip6tfJzoQw7upT9/36tat6l4ZlH9jKGKDVqzSLi1KAsb8BoIVX8A+2AJLE1ESwFpTccToAOgEzeKRFXDIkgrYpl1KZAXssqpH8OMOeOkE602FZx8YTj3pOWhygDs3jos3W/aciQugA+u0illIyKQACwnqNgfKQtglDN8KjySEMJUPBWi1+CB9E3QKxUC8Awu9mgqodlUXfKbgV9Rz1XiyX03wV89d0x0BL6dHQrd7VAKCXheM4dy2gRevp3djbl7TAwUM+TU9y8zpQK/vgwJcaBQiGnbn8xK0X/RywOJTZ+9EEp59IJUaDryStRcu0P+1CAHvrJh2oRZ8Rq6vsLAOw+4RAswweacu6jgDP0pCJzN5g0kBJlrENgM/Yk8kBOh2j1kBnV2onQr7PT6xsANKz7og38WFG7BGZ8w6YGJVxB22QSLw4oX1tkzlokmAFdb4OwYn4LQF7v6R5+4+bT953y6hc0IXLHrP4KYAOXLNgZqLeQ5YRUtv6VwVIEcutHy0CdDSB0qWHJAjF2o+2gRo6RslPec2yJELNR9tAqzmR6YL5PZCSUCvopmkfwF/34HSffgEAAD//+vjeMsAAAAGSURBVAMAk3WdQY6ZCs4AAAAASUVORK5CYII=","t":"image/png","n":"cursor.cur"},"title":true},"foot":"You've reached the street.","at":1798484976607}</script>
 <script id="core">
 /* ------------------------------------------------------------------
    The neighbourhood. One drawing, six skins. Everything here is drawn
@@ -784,7 +800,7 @@ const Bio = (() => {
     const bio = (p.bio || []).filter(Boolean);
     if (bio.length) bits.push(p.type === false || calm.matches ? `<div class="bio" data-edit="profile">${bio.map(b => esc(b)).join('<br>')}</div>` : `<div class="bio" data-edit="profile"><span class="vh">${bio.map(esc).join('. ')}</span><span class="ty" aria-hidden="true"></span><span class="car" aria-hidden="true"></span></div>`);
     if (p.place || (OWN && p.views)) bits.push(`<div class="meta" data-edit="profile">${p.place ? `<span>${icon('pin')}${esc(p.place)}</span>` : ''}${OWN && p.views ? `<span id="views" hidden>${icon('eye')}<b></b></span>` : ''}</div>`);
-    if (d.on && (d.name || d.id || d.guild)) bits.push(`<button class="pres" data-act="copy" data-copy="${esc(d.name)}" data-edit="profile"><span class="face">${d.avatar || d.face ? pic(d.avatar || d.face) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button>`);
+    if (d.on && (d.name || d.id || way(d))) bits.push(`<div class="pres" data-edit="profile"><button class="me2" data-act="copy" data-copy="${esc(d.name)}"><span class="face">${d.avatar ? pic(d.avatar) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button><div class="acts2" hidden></div></div>`);
     if (site.socials?.length) bits.push(`<ul class="soc" data-edit="socials">${site.socials.map(s => { const n = NET[s.k] || NET.site, u = link(s.v), t = s.label || n[0], c = site.look.socColor === 'brand' ? n[3] : site.look.socColor === 'accent' ? 'var(--acc)' : '', i = s.img ? pic(s.img) : netIcon(s.k), st = c ? ` style="--c:${c}"` : ''; return u ? `<a ${out(u)} aria-label="${esc(t)}" data-tip="${esc(t)}"${st}>${i}</a>` : `<button data-act="copy" data-copy="${esc(s.v)}" aria-label="Copy ${esc(t)}: ${esc(s.v)}" data-tip="${esc(s.v || t)}"${st}>${i}</button>`; }).map(q => `<li>${q}</li>`).join('')}</ul>`);
     $('#who').innerHTML = bits.join(''); $('#who').hidden = !bits.length;
     typing(bio);
@@ -801,22 +817,26 @@ const Bio = (() => {
     })();
   }
   /* ---- live Discord status, on his own domain only ---- */
-  const MOOD = { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }, way = d => d.live ?? (d.guild ? 'server' : d.id ? 'lanyard' : '');
-  async function guild(id) { // a Discord server's public widget: who is online in it, and in which game
-    const r = await fetch(`https://discord.com/api/guilds/${encodeURIComponent(id)}/widget.json`), j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.message || 'no widget'), { code: j.code || r.status }); return j.members || [];
-  }
-  const mine = (l, who) => l.find(m => m.username === who) || (l.length === 1 ? l[0] : null);
+  const MOOD = { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }, HELP = () => JSON.parse($('#home')?.textContent || '{}').door || site.profile.discord?.door || '', way = d => d.live === 'bot' ? 'bot' : d.live === undefined && d.id ? 'lanyard' : '';
   const ASK = {
-    server: async d => { const m = mine(await guild(d.guild), d.who), g = m?.game?.name; return { mood: m?.status || 'offline', name: m?.username || d.who, text: g ? 'Playing ' + g : '', face: m?.avatar_url }; },
-    lanyard: async d => { const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(d.id))).json(); if (!q) return null; const u = q.discord_user || {}, l = q.activities || [], g = l.find(a => a.type === 0); return { mood: q.discord_status, name: u.global_name || u.username, user: u.username, text: q.spotify ? `Listening to ${q.spotify.song} by ${q.spotify.artist}` : g ? 'Playing ' + g.name : l.find(a => a.type === 4)?.state || '', face: u.avatar && `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128` }; }
+    bot: async d => { const q = await (await fetch(HELP() + '/live')).json(); Bio.heard?.(q); if (q.off || q.server === false) return null; const p = q.person || {}; return { mood: q.mood, name: p.name, user: p.user, face: p.face, frame: p.frame, note: d.s_note === false ? null : q.note, song: d.s_song === false ? null : q.song, game: d.s_game === false ? null : q.game }; }, // his own bot, through the helper
+    lanyard: async d => { const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(d.id))).json(); if (!q) return null; const u = q.discord_user || {}, l = q.activities || [], g = l.find(a => a.type === 0), t = l.find(a => a.type === 4)?.state; return { mood: q.discord_status, name: u.global_name || u.username, user: u.username, note: t ? { text: t } : null, song: q.spotify ? { app: 'Spotify', title: q.spotify.song, by: q.spotify.artist } : null, game: g ? { verb: 'Playing', name: g.name } : null, face: u.avatar && `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128` }; }
   };
   let poll = 0, ask = null, last = {};
   function presence(d) {
-    clearInterval(poll); ask = null; const w = d.on && way(d), key = w === 'server' ? d.guild : w === 'lanyard' ? d.id : ''; if (!/^\d{17,20}$/.test(key || '')) return;
-    const wear = q => { const box = $('.pres'), dot = box && $('.dot', box); if (!q || !box) return; dot.hidden = false; dot.className = 'dot ' + q.mood; if (q.name) $('b', box).textContent = q.name; if (q.user) box.dataset.copy = q.user; $('small', box).textContent = q.text || MOOD[q.mood] || d.note || 'Offline'; if (q.face && !d.avatar) { const f = $('.face', box).firstElementChild, m = new Image; m.src = q.face; m.alt = ''; m.onload = () => f.replaceWith(m); } };
-    ask = async () => { if (document.hidden) return; if (last.key === key + d.who && Date.now() - last.at < 25e3) return wear(last.q); try { const q = await ASK[w](d); last = { key: key + d.who, at: Date.now(), q }; if (key === (w === 'server' ? site.profile.discord?.guild : site.profile.discord?.id)) wear(q); } catch { /* no answer: the card keeps his own words */ } };
-    ask(); poll = setInterval(ask, w === 'server' ? 6e4 : 3e4);
+    clearInterval(poll); ask = null; const w = d.on && way(d); if (!w || (w === 'lanyard' && !/^\d{17,20}$/.test(d.id))) return; const key = [w, d.id, d.s_note, d.s_song, d.s_game].join();
+    ask = async () => { if (document.hidden) return; if (last.key === key && Date.now() - last.at < 12e3) return wear(d, last.q); try { const q = await ASK[w](d); last = { key, at: Date.now(), q }; wear(site.profile.discord, q); } catch { /* no answer: the card keeps his own words */ } };
+    ask(); poll = setInterval(ask, w === 'bot' ? 2e4 : 3e4);
   }
+  const act2 = (kind, x) => { const T = x.link ? 'a' : 'div'; return `<${T} class="do ${kind}" ${x.link ? `href="${esc(x.link)}" target="_blank" rel="noopener"` : ''}><span class="art">${x.art ? `<img src="${esc(x.art)}" alt="" decoding="async">` : icon(kind === 'song' ? 'music' : 'pad')}</span><span class="tx"><em>${kind === 'song' ? 'Listening to ' + esc(x.app || 'music') : esc(x.verb)}</em><b>${esc((kind === 'song' ? x.title : x.name) || '')}</b>${kind === 'song' ? (x.by ? `<small>${esc(x.by)}</small>` : '') : x.line ? `<small>${esc(x.line)}</small>` : ''}${kind === 'song' && x.to > x.from ? `<i class="run" data-from="${+x.from}" data-to="${+x.to}"><i></i></i>` : x.from ? `<small class="run" data-from="${+x.from}"></small>` : ''}</span></${T}>`; };
+  function wear(d, q) { // dress the card in what Discord says right now
+    const box = $('.pres'); if (!box || !d) return; const dot = $('.dot', box), say = $('.me2 small', box), face = $('.face', box); if (!q) { if (box.dataset.on) { delete box.dataset.on; dot.hidden = true; say.textContent = d.note || ''; $('.me2 b', box).textContent = d.name || 'Discord'; const a = $('.acts2', box); a.hidden = true; a.innerHTML = a.dataset.h = ''; } return; } box.dataset.on = 1; dot.hidden = false; dot.className = 'dot ' + q.mood; if (q.name) $('.me2 b', box).textContent = q.name; if (q.user && !d.name) $('.me2', box).dataset.copy = q.user;
+    const n = q.note, words = n && [n.emoji && esc(n.emoji), n.img && `<img src="${esc(n.img)}" alt="">`, n.text && esc(n.text)].filter(Boolean).join(' '); say.innerHTML = words || esc(MOOD[q.mood] || d.note || 'Offline');
+    if (q.face && !d.avatar && face.dataset.src !== q.face) { face.dataset.src = q.face; const m = new Image; m.src = q.face; m.alt = ''; m.onload = () => face.firstElementChild.replaceWith(m); } const f = $('.frame', face); if (q.frame && !d.avatar) { if (!f) dot.insertAdjacentHTML('beforebegin', `<img class="frame" src="${esc(q.frame)}" alt="">`); } else f?.remove();
+    const h = (q.song ? act2('song', q.song) : '') + (q.game ? act2('game', q.game) : ''), a = $('.acts2', box); if (a.dataset.h !== h) { a.dataset.h = h; a.innerHTML = h; a.hidden = !h; } pace();
+  }
+  const hm = s => s < 60 ? 'just now' : s < 3600 ? `for ${s / 60 | 0} min` : `for ${s / 3600 | 0} h${s / 60 % 60 >= 1 ? ` ${s / 60 % 60 | 0} min` : ''}`;
+  function pace() { for (const e of $$('.pres .run')) { const from = +e.dataset.from, to = +e.dataset.to, n = Date.now(); if (to) { e.firstElementChild.style.width = clamp((n - from) / (to - from) * 100, 0, 100) + '%'; if (n > to + 1500 && !e.over) { e.over = 1; last = {}; ask?.(); } } else e.textContent = hm(Math.max(0, (n - from) / 1000)); } } // song bar and "for 2 h" move by themselves
   document.addEventListener('visibilitychange', () => { document.hidden || ask?.(); });
   let count = 0;
   async function views(on) { // his own domain only: a free public counter, one hit per visit and none from the panel
@@ -867,7 +887,7 @@ const Bio = (() => {
     for (const c of $$('.count[data-at]')) { let at = +c.dataset.at; const now = Date.now(); if (c.hasAttribute('data-yearly') && at) { const d = new Date(at); while (d.getTime() + 864e5 < now) d.setFullYear(d.getFullYear() + 1); at = d.getTime(); }
       const s = Math.max(0, Math.floor((at - now) / 1000)), done = s === 0; const v = [s / 86400 | 0, (s / 3600 | 0) % 24, (s / 60 | 0) % 60, s % 60]; const dl = $('dl', c), h = $('h2', c); dl.hidden = done && at > 0; if (done && at) h.textContent = c.dataset.done; $$('dd', dl).forEach((e, i) => { const t = String(v[i]).padStart(i ? 2 : 1, '0'); if (e.textContent !== t) e.textContent = t; }); }
   }
-  setInterval(() => document.hidden || tick(), 1000);
+  setInterval(() => { if (!document.hidden) { tick(); pace(); } }, 1000);
 
   function end() {
     $('#end').innerHTML = `<svg class="door" viewBox="0 0 210 176" aria-hidden="true"><ellipse cx="105" cy="168" rx="104" ry="9" fill="var(--lamp)" opacity=".16"/><path d="M36 170V8h138v162z" fill="var(--slab)"/><path d="M36 8h138" stroke="var(--edge)" stroke-width="3"/><rect x="46" y="18" width="118" height="28" fill="var(--lamp)"/><text x="105" y="39" text-anchor="middle" font-family="var(--fb),sans-serif" font-weight="800" font-size="20" fill="var(--near)">30</text><rect x="46" y="52" width="57" height="118" fill="var(--lamp)" opacity=".92"/><rect x="107" y="52" width="57" height="118" fill="var(--lamp)" opacity=".92"/><g fill="none" stroke="var(--near)" stroke-width="3"><path d="M46 52h57v118H46zM107 52h57v118h-57z"/><path d="M60 52v118M74 52v118M88 52v118M121 52v118M135 52v118M149 52v118M46 90h57M107 90h57M46 134h57M107 134h57" stroke-width="2.2"/><circle cx="74" cy="112" r="15"/><circle cx="135" cy="112" r="15"/></g><path d="M97 104v18M113 104v18" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><g fill="var(--near)"><path d="M14 170v-20h16v20z"/><path d="M180 170v-20h16v20z"/></g><g fill="var(--edge)"><circle cx="22" cy="138" r="12"/><circle cx="14" cy="146" r="8"/><circle cx="31" cy="146" r="8"/><circle cx="188" cy="138" r="12"/><circle cx="180" cy="146" r="8"/><circle cx="197" cy="146" r="8"/></g></svg>${site.foot ? `<p data-edit="profile">${esc(site.foot)}</p>` : ''}`;
@@ -896,7 +916,7 @@ const Bio = (() => {
   const parts = { look, top, who, blocks, end, fit, player: () => Player.draw(), fx: () => Fx.set() };
   function draw(...p) { if (!p.length) p = ['look', 'top', 'who', 'blocks', 'end', 'player', 'fx']; for (const q of p) { if (q.startsWith('block:')) block(q.slice(6)); else parts[q]?.(); } }
 
-  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way, guild, mine,
+  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way,
     get site() { return site; }, set site(v) { site = v; }, get editing() { return editing; }, set editing(v) { editing = v; } };
 })();
 
@@ -1083,7 +1103,7 @@ const Gate = (() => {
   if (OWN && !DESK && Bio.site.fx?.title !== false && !calm.matches) { const n = '@' + (Bio.site.profile.name || 'me'); let i = n.length, d = -1; setInterval(() => { i += d; if (i <= 1) d = 1; if (i >= n.length + 6) d = -1; document.title = n.slice(0, Math.max(1, i)); }, 330); }
   const fa = document.createElement('link'); fa.rel = 'stylesheet'; fa.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css';
   for (const [c, i] of [['x', 'x'], ['a', 'left'], ['z', 'right']]) $(`#box .${c}`).innerHTML = Bio.icon(i);
-  if (OWN && !DESK && Bio.keep.get('panel-key')) { const a = document.createElement('a'); a.id = 'edit'; a.href = 'panel/'; a.innerHTML = Bio.icon('wrench') + 'Edit page'; $('#stage').append(a); } // only on a device that holds the key
+  if (OWN && !DESK && (Bio.keep.get('panel-key') || Bio.keep.get('panel-pass'))) { const a = document.createElement('a'); a.id = 'edit'; a.href = 'panel/'; a.innerHTML = Bio.icon('wrench') + 'Edit page'; $('#stage').append(a); } // only on a device that's logged in
   Bio.draw(); DESK ? Gate.enter(true) : Gate.build(); document.head.append(fa); requestAnimationFrame(frame);
 }
 </script>

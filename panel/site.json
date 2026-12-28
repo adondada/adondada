@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 6,
+ "rev": 7,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -209,13 +209,15 @@
   "tracks": [
    {
     "id": "t1",
-    "title": "Rooftop",
-    "artist": "",
+    "title": "Astynomia",
+    "artist": "ATC Nico, Ggreco",
     "cover": {
-     "art": "disc"
+     "f": "media/634f3777335e.webp",
+     "t": "image/webp"
     },
     "src": {
-     "synth": 1
+     "f": "media/8377076dcfb7.mp3",
+     "t": "audio/mpeg"
     }
    }
   ]
@@ -262,6 +264,14 @@
  "foot": "You've reached the street.",
  "library": [
   {
+   "f": "media/634f3777335e.webp",
+   "t": "image/webp"
+  },
+  {
+   "f": "media/d3dd209557fa.webp",
+   "t": "image/webp"
+  },
+  {
    "f": "media/03-file.mp4",
    "t": "video/mp4"
   },
@@ -274,5 +284,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798480282469
+ "at": 1798480879632
 }

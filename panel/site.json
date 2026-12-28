@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 10,
+ "rev": 11,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -55,7 +55,7 @@
   {
    "id": "s2",
    "k": "instagram",
-   "v": "https://instagram.com/ad0nd4da"
+   "v": "https://instagram.com/0snus"
   },
   {
    "id": "s3",
@@ -302,5 +302,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798486006719
+ "at": 1798486071736
 }

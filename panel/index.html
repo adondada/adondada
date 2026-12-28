@@ -2,7 +2,7 @@
 <html lang="en" data-mode="own" data-desk>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-0iHm/JoSrhhEfF8rjYCpULs/5XtmZWaqAwD/ux0c7aI=' 'sha256-zCjzYttd9i1QIIBWTOFu1BYcc5wuGB+frp6Ei/MLcOU='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://discord.com https://cdn.discordapp.com https://api.lanyard.rest https://abacus.jasoncameron.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-hq6SW/yZx2NyRFzRPH4VLb9kvTnD8lUdmha07fIrNXk=' 'sha256-2hpsGeBB5zNCyVOt9vzyH0zX12MLrFI3zhV5MCy3+Yc='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://i.scdn.co; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://api.lanyard.rest https://abacus.jasoncameron.dev https://0sn-door.adondada.workers.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
 <script id="hop">if(location.protocol==='http:'&&location.hostname==="0sn.us")location.replace('https:'+location.href.slice(5))</script>
 <title>Control panel</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -107,14 +107,30 @@ ul{list-style:none}
 .meta{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 18px;color:var(--mute)}
 .meta span{display:inline-flex;align-items:center;gap:6px}
 .meta .i{color:var(--acc)}
-.pres{display:flex;align-items:center;gap:13px;width:min(100%,400px);padding:11px 14px 11px 11px;border-radius:var(--r);background:var(--card);text-align:left;text-decoration:none}
+.pres{width:min(100%,420px);border-radius:var(--r);background:var(--card);text-align:left;overflow:hidden}
+.me2{display:flex;align-items:center;gap:13px;width:100%;padding:11px 14px 11px 11px;border-radius:var(--r)}
+.me2:focus-visible,.pres a:focus-visible{outline-offset:-3px}
 .pres .face{position:relative;flex:none;width:54px;height:54px}
-.pres .face>*:first-child{width:54px;height:54px;border-radius:50%;object-fit:cover;background:var(--card2);display:grid;place-items:center;font-size:25px}
+.pres .face>:first-child{width:54px;height:54px;border-radius:50%;object-fit:cover;background:var(--card2);display:grid;place-items:center;font-size:25px}
+.pres .frame{position:absolute;inset:-5px;width:64px;height:64px;max-width:none;pointer-events:none}
 .pres .dot{position:absolute;right:-1px;bottom:-1px;width:17px;height:17px;border-radius:50%;border:3.5px solid var(--card);background:#8b8f98}
 .dot.online{background:#2fb36a}.dot.idle{background:#f0a72e}.dot.dnd{background:#ea4247}
-.pres b{display:block;font-weight:700;line-height:1.25}
-.pres small{display:block;font-size:14.5px;line-height:1.35;color:var(--mute);overflow:hidden;text-overflow:ellipsis}
-.pres .i{margin-left:auto;color:var(--mute)}
+.me2>span:nth-child(2){min-width:0;flex:1}
+.pres b{display:block;font-weight:700;line-height:1.25;overflow-wrap:anywhere}
+.pres small{display:block;font-size:14.5px;line-height:1.35;color:var(--mute);overflow-wrap:anywhere}
+.me2 small img{display:inline-block;width:1.25em;height:1.25em;object-fit:contain;vertical-align:-.25em}
+.me2 .i{color:var(--mute)}
+.acts2{display:grid;gap:9px;padding:0 11px 11px}
+.do{display:flex;align-items:center;gap:13px;padding:9px;border-radius:max(6px,calc(var(--r) - 8px));background:var(--card2);color:inherit;text-decoration:none}
+a.do:hover b{text-decoration:underline;text-underline-offset:3px}
+.do .art{flex:none;display:grid;place-items:center;width:56px;height:56px;border-radius:8px;overflow:hidden;background:var(--card);color:var(--mute);font-size:24px}
+.do .art img{width:100%;height:100%;object-fit:cover}
+.do .tx{flex:1;min-width:0}
+.do em{display:block;font-style:normal;font-size:13px;line-height:1.3;color:var(--acc);font-weight:700}
+.do b,.do small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap;overflow-wrap:normal}
+.do small{font-size:14px}
+i.run{display:block;height:4px;margin-top:7px;border-radius:9px;background:var(--line);overflow:hidden}
+i.run i{display:block;height:100%;width:0;border-radius:9px;background:var(--acc)}
 .soc{display:flex;flex-wrap:wrap;justify-content:center;gap:0 2px;margin-top:2px}
 .soc li{display:grid}
 .soc li>*{position:relative;display:grid;place-items:center;width:calc(var(--socs,27px) + 24px);height:calc(var(--socs,27px) + 24px);border-radius:14px;font-size:var(--socs,27px);text-decoration:none;color:var(--c,var(--ink));transition:transform .18s,background .18s}
@@ -441,7 +457,7 @@ position:fixed;z-index:40;inset:0 0 0 auto;width:min(440px,100%);display:grid;gr
 #panel .off input:not(:focus){border-color:var(--ac)}
 #panel .warn{color:var(--ac);display:none}#panel .off .warn{display:block}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 12px}
-.sw{display:flex;align-items:center;gap:14px;min-height:44px;margin-bottom:10px;cursor:pointer}
+.sw{position:relative;display:flex;align-items:center;gap:14px;min-height:44px;margin-bottom:10px;cursor:pointer}
 .sw>span{flex:1;font-weight:600;font-size:14.5px;line-height:1.35}.sw small{font-weight:400;margin-top:2px}
 .sw input{position:absolute;opacity:0;width:1px;height:1px}
 .sw i{flex:none;width:48px;height:28px;padding:3px;border-radius:99px;background:color-mix(in srgb,var(--mt) 60%,transparent);transition:.16s}
@@ -530,18 +546,33 @@ position:fixed;z-index:40;inset:0 0 0 auto;width:min(440px,100%);display:grid;gr
 .editing #gate{display:none}
 #panel .note ol{display:grid;gap:7px;margin:9px 0 0;padding-left:21px;line-height:1.4}
 #panel a:not(.big,.mid){color:var(--ac);font-weight:600}
-.note.ok>.i{width:1.1em;height:1.1em;margin-right:7px;color:var(--ok);vertical-align:-.16em}
+.note.ok>.i{display:inline-block;width:1.1em;height:1.1em;margin-right:7px;color:var(--ok);vertical-align:-.16em}
 .note.bad{background:color-mix(in srgb,var(--ac) 13%,var(--b2))}
-.me{display:flex;align-items:center;gap:11px;width:100%;margin-top:9px;padding:7px 9px;border-radius:11px!important;background:var(--b2);text-align:left}
-button.me:hover{box-shadow:inset 0 0 0 1.5px var(--ac)}
-.me img{width:40px;height:40px;border-radius:50%}.me b{margin:0!important;line-height:1.25}
+.steps{display:grid;gap:20px;margin:0 0 18px;padding:0;list-style:none}
+.steps>li{display:grid;grid-template-columns:30px minmax(0,1fr);gap:12px;counter-increment:st}
+.steps b{display:block;font-size:15.5px;line-height:1.3}
+#panel .steps small{margin:3px 0 10px}
+.ck{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;background:var(--b3);color:var(--ik);font-style:normal;font-weight:800;font-size:14.5px}
+.ck:empty::before{content:counter(st)}
+.ck.on{background:var(--ok);color:var(--bg);font-size:15px}
+.steps .mid{margin:0 6px 6px 0}
+.tok{display:flex;gap:8px}.tok input{flex:1;min-width:0;height:44px;padding:0 12px;border:1.5px solid var(--ln);border-radius:11px;background:var(--b2);color:var(--ik);font-size:16px}
+.tok .mid{min-height:44px;margin:0}
+.copyme code{font:600 14.5px/1.3 ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.blurple{background:#5865f2!important;color:#fff!important}.blurple:hover{background:#4752c4!important}
+#panel .blurple:disabled{background:var(--b3)!important;color:var(--mt)!important}
+.blurple i{font-size:1.25em}
 .editing .embed iframe{pointer-events:none}
 /* ---------- the door to the panel, on his own domain ---------- */
 #lock{position:fixed;z-index:50;inset:0;display:grid;grid-template-columns:minmax(0,404px);justify-content:center;align-content:safe center;gap:20px;padding:26px 16px 34px;overflow-y:auto;background:color-mix(in srgb,var(--sky0) 56%,transparent);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);font:400 16px/1.45 Commissioner,system-ui,sans-serif;transition:opacity .4s,transform .4s}
 #lock.open{opacity:0;transform:scale(1.03);pointer-events:none}
 #lock .plate{position:relative;display:grid;padding:30px 28px 28px;border-radius:20px;color:#2a1416;background:linear-gradient(158deg,#f2ece8 0%,#cfc3bd 34%,#e8dfda 52%,#b9aba5 100%);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #8d7f7a55,inset 0 -3px 0 #8d7f7a88,0 26px 50px rgba(0,0,0,.5),0 3px 0 #776a66}
 #lock h1{margin:0 0 16px;font:900 46px/.95 'Sofia Sans Extra Condensed',Commissioner,sans-serif;letter-spacing:-.01em}
-#lock form>label:not(.rem){font-weight:700;margin-bottom:6px}
+#lock .ky{display:grid}#lock .ky>label:not(.rem){font-weight:700;margin-bottom:6px}
+#lock:not(.ky) .ky,#lock:not(.dc) .dc,#lock:not(.ky)>.how,#lock:not(.wait) .hold,#lock.wait .swap{display:none}
+#lock .dc p{margin:12px 0 0;color:#5c4744;text-align:center}#lock .hold{margin:4px 0 6px;color:#5c4744}
+#lock .blurple{display:flex;align-items:center;justify-content:center;gap:11px;width:100%;font-size:19px}
+#lock .swap{justify-self:center;margin-top:14px;padding:4px 8px;color:#5c4744;text-decoration:underline;text-underline-offset:3px;font-size:15px}#lock .swap[hidden]{display:none}
 #lk{width:100%;height:54px;padding:0 14px;border:0;border-radius:7px;background:#fffaf0;color:#2a1416;box-shadow:inset 0 1px 3px #0007,0 1px 0 #fff;font-size:17px}
 #lk::placeholder{color:#7a6663}
 #lock :focus-visible{outline:3px solid #a3182a;outline-offset:3px}
@@ -557,7 +588,7 @@ button.me:hover{box-shadow:inset 0 0 0 1.5px var(--ac)}
 #lock li::before{content:counter(s);position:absolute;left:0;top:-1px;display:grid;place-items:center;width:26px;height:26px;border-radius:50%;background:#2a1416;color:#fffaf0;font-weight:800;font-size:14.5px}
 #lock li a{display:inline-flex;align-items:center;gap:7px;min-height:44px;margin-top:-10px;padding:0 17px;border-radius:11px;background:#a3182a;color:#fff;font-weight:800;text-decoration:none}
 #lock li a:hover{background:#b81e32}
-@media(min-width:900px) and (min-height:560px){#lock{grid-template-columns:minmax(0,392px) minmax(0,392px);align-items:center;gap:26px}}
+@media(min-width:900px) and (min-height:560px){#lock.ky{grid-template-columns:minmax(0,392px) minmax(0,392px);align-items:center;gap:26px}}
 @media(min-width:900px){.editing{--panelw:440px}}
 .editing{overflow:visible}
 @media(max-width:899px){
@@ -596,7 +627,7 @@ button.me:hover{box-shadow:inset 0 0 0 1.5px var(--ac)}
 <dialog id="box" aria-label="Photo"><div class="v"></div><p></p><button class="x" aria-label="Close"></button><button class="a" aria-label="Previous photo"></button><button class="z" aria-label="Next photo"></button></dialog>
 <div id="toast" role="status"></div>
 <script type="application/json" id="data">{"v":1,"rev":0,"domain":"https://0sn.us","profile":{"name":"adondada","fx":"sign","avatar":{"art":"cat"},"bio":[]},"socials":[],"blocks":[],"music":{"show":false,"tracks":[]},"look":{"skin":"cherry","shape":"building","bg":{"mode":"scene"},"fontD":"Sofia Sans Extra Condensed","fontB":"Commissioner","acc":"","ink":"","card":"","house":"","card_style":"solid","wall":53,"blur":6,"radius":20,"width":720,"links":"left","socColor":"plain","socSize":27},"fx":{"gate":"off","weather":"none"},"foot":""}</script>
-<script type="application/json" id="home">{"repo":"adondada/adondada","branch":"gh-pages","at":"https://0sn.us"}</script>
+<script type="application/json" id="home">{"repo":"adondada/adondada","branch":"gh-pages","at":"https://0sn.us","door":"https://0sn-door.adondada.workers.dev"}</script>
 <script id="core">
 /* ------------------------------------------------------------------
    The neighbourhood. One drawing, six skins. Everything here is drawn
@@ -958,7 +989,7 @@ const Bio = (() => {
     const bio = (p.bio || []).filter(Boolean);
     if (bio.length) bits.push(p.type === false || calm.matches ? `<div class="bio" data-edit="profile">${bio.map(b => esc(b)).join('<br>')}</div>` : `<div class="bio" data-edit="profile"><span class="vh">${bio.map(esc).join('. ')}</span><span class="ty" aria-hidden="true"></span><span class="car" aria-hidden="true"></span></div>`);
     if (p.place || (OWN && p.views)) bits.push(`<div class="meta" data-edit="profile">${p.place ? `<span>${icon('pin')}${esc(p.place)}</span>` : ''}${OWN && p.views ? `<span id="views" hidden>${icon('eye')}<b></b></span>` : ''}</div>`);
-    if (d.on && (d.name || d.id || d.guild)) bits.push(`<button class="pres" data-act="copy" data-copy="${esc(d.name)}" data-edit="profile"><span class="face">${d.avatar || d.face ? pic(d.avatar || d.face) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button>`);
+    if (d.on && (d.name || d.id || way(d))) bits.push(`<div class="pres" data-edit="profile"><button class="me2" data-act="copy" data-copy="${esc(d.name)}"><span class="face">${d.avatar ? pic(d.avatar) : `<span>${netIcon('discord')}</span>`}<span class="dot" hidden></span></span><span><b>${esc(d.name || 'Discord')}</b><small>${esc(d.note)}</small></span>${icon('copy')}</button><div class="acts2" hidden></div></div>`);
     if (site.socials?.length) bits.push(`<ul class="soc" data-edit="socials">${site.socials.map(s => { const n = NET[s.k] || NET.site, u = link(s.v), t = s.label || n[0], c = site.look.socColor === 'brand' ? n[3] : site.look.socColor === 'accent' ? 'var(--acc)' : '', i = s.img ? pic(s.img) : netIcon(s.k), st = c ? ` style="--c:${c}"` : ''; return u ? `<a ${out(u)} aria-label="${esc(t)}" data-tip="${esc(t)}"${st}>${i}</a>` : `<button data-act="copy" data-copy="${esc(s.v)}" aria-label="Copy ${esc(t)}: ${esc(s.v)}" data-tip="${esc(s.v || t)}"${st}>${i}</button>`; }).map(q => `<li>${q}</li>`).join('')}</ul>`);
     $('#who').innerHTML = bits.join(''); $('#who').hidden = !bits.length;
     typing(bio);
@@ -975,22 +1006,26 @@ const Bio = (() => {
     })();
   }
   /* ---- live Discord status, on his own domain only ---- */
-  const MOOD = { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }, way = d => d.live ?? (d.guild ? 'server' : d.id ? 'lanyard' : '');
-  async function guild(id) { // a Discord server's public widget: who is online in it, and in which game
-    const r = await fetch(`https://discord.com/api/guilds/${encodeURIComponent(id)}/widget.json`), j = await r.json(); if (!r.ok) throw Object.assign(new Error(j.message || 'no widget'), { code: j.code || r.status }); return j.members || [];
-  }
-  const mine = (l, who) => l.find(m => m.username === who) || (l.length === 1 ? l[0] : null);
+  const MOOD = { online: 'Online', idle: 'Away', dnd: 'Do not disturb' }, HELP = () => JSON.parse($('#home')?.textContent || '{}').door || site.profile.discord?.door || '', way = d => d.live === 'bot' ? 'bot' : d.live === undefined && d.id ? 'lanyard' : '';
   const ASK = {
-    server: async d => { const m = mine(await guild(d.guild), d.who), g = m?.game?.name; return { mood: m?.status || 'offline', name: m?.username || d.who, text: g ? 'Playing ' + g : '', face: m?.avatar_url }; },
-    lanyard: async d => { const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(d.id))).json(); if (!q) return null; const u = q.discord_user || {}, l = q.activities || [], g = l.find(a => a.type === 0); return { mood: q.discord_status, name: u.global_name || u.username, user: u.username, text: q.spotify ? `Listening to ${q.spotify.song} by ${q.spotify.artist}` : g ? 'Playing ' + g.name : l.find(a => a.type === 4)?.state || '', face: u.avatar && `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128` }; }
+    bot: async d => { const q = await (await fetch(HELP() + '/live')).json(); Bio.heard?.(q); if (q.off || q.server === false) return null; const p = q.person || {}; return { mood: q.mood, name: p.name, user: p.user, face: p.face, frame: p.frame, note: d.s_note === false ? null : q.note, song: d.s_song === false ? null : q.song, game: d.s_game === false ? null : q.game }; }, // his own bot, through the helper
+    lanyard: async d => { const { data: q } = await (await fetch('https://api.lanyard.rest/v1/users/' + encodeURIComponent(d.id))).json(); if (!q) return null; const u = q.discord_user || {}, l = q.activities || [], g = l.find(a => a.type === 0), t = l.find(a => a.type === 4)?.state; return { mood: q.discord_status, name: u.global_name || u.username, user: u.username, note: t ? { text: t } : null, song: q.spotify ? { app: 'Spotify', title: q.spotify.song, by: q.spotify.artist } : null, game: g ? { verb: 'Playing', name: g.name } : null, face: u.avatar && `https://cdn.discordapp.com/avatars/${u.id}/${u.avatar}.webp?size=128` }; }
   };
   let poll = 0, ask = null, last = {};
   function presence(d) {
-    clearInterval(poll); ask = null; const w = d.on && way(d), key = w === 'server' ? d.guild : w === 'lanyard' ? d.id : ''; if (!/^\d{17,20}$/.test(key || '')) return;
-    const wear = q => { const box = $('.pres'), dot = box && $('.dot', box); if (!q || !box) return; dot.hidden = false; dot.className = 'dot ' + q.mood; if (q.name) $('b', box).textContent = q.name; if (q.user) box.dataset.copy = q.user; $('small', box).textContent = q.text || MOOD[q.mood] || d.note || 'Offline'; if (q.face && !d.avatar) { const f = $('.face', box).firstElementChild, m = new Image; m.src = q.face; m.alt = ''; m.onload = () => f.replaceWith(m); } };
-    ask = async () => { if (document.hidden) return; if (last.key === key + d.who && Date.now() - last.at < 25e3) return wear(last.q); try { const q = await ASK[w](d); last = { key: key + d.who, at: Date.now(), q }; if (key === (w === 'server' ? site.profile.discord?.guild : site.profile.discord?.id)) wear(q); } catch { /* no answer: the card keeps his own words */ } };
-    ask(); poll = setInterval(ask, w === 'server' ? 6e4 : 3e4);
+    clearInterval(poll); ask = null; const w = d.on && way(d); if (!w || (w === 'lanyard' && !/^\d{17,20}$/.test(d.id))) return; const key = [w, d.id, d.s_note, d.s_song, d.s_game].join();
+    ask = async () => { if (document.hidden) return; if (last.key === key && Date.now() - last.at < 12e3) return wear(d, last.q); try { const q = await ASK[w](d); last = { key, at: Date.now(), q }; wear(site.profile.discord, q); } catch { /* no answer: the card keeps his own words */ } };
+    ask(); poll = setInterval(ask, w === 'bot' ? 2e4 : 3e4);
   }
+  const act2 = (kind, x) => { const T = x.link ? 'a' : 'div'; return `<${T} class="do ${kind}" ${x.link ? `href="${esc(x.link)}" target="_blank" rel="noopener"` : ''}><span class="art">${x.art ? `<img src="${esc(x.art)}" alt="" decoding="async">` : icon(kind === 'song' ? 'music' : 'pad')}</span><span class="tx"><em>${kind === 'song' ? 'Listening to ' + esc(x.app || 'music') : esc(x.verb)}</em><b>${esc((kind === 'song' ? x.title : x.name) || '')}</b>${kind === 'song' ? (x.by ? `<small>${esc(x.by)}</small>` : '') : x.line ? `<small>${esc(x.line)}</small>` : ''}${kind === 'song' && x.to > x.from ? `<i class="run" data-from="${+x.from}" data-to="${+x.to}"><i></i></i>` : x.from ? `<small class="run" data-from="${+x.from}"></small>` : ''}</span></${T}>`; };
+  function wear(d, q) { // dress the card in what Discord says right now
+    const box = $('.pres'); if (!box || !d) return; const dot = $('.dot', box), say = $('.me2 small', box), face = $('.face', box); if (!q) { if (box.dataset.on) { delete box.dataset.on; dot.hidden = true; say.textContent = d.note || ''; $('.me2 b', box).textContent = d.name || 'Discord'; const a = $('.acts2', box); a.hidden = true; a.innerHTML = a.dataset.h = ''; } return; } box.dataset.on = 1; dot.hidden = false; dot.className = 'dot ' + q.mood; if (q.name) $('.me2 b', box).textContent = q.name; if (q.user && !d.name) $('.me2', box).dataset.copy = q.user;
+    const n = q.note, words = n && [n.emoji && esc(n.emoji), n.img && `<img src="${esc(n.img)}" alt="">`, n.text && esc(n.text)].filter(Boolean).join(' '); say.innerHTML = words || esc(MOOD[q.mood] || d.note || 'Offline');
+    if (q.face && !d.avatar && face.dataset.src !== q.face) { face.dataset.src = q.face; const m = new Image; m.src = q.face; m.alt = ''; m.onload = () => face.firstElementChild.replaceWith(m); } const f = $('.frame', face); if (q.frame && !d.avatar) { if (!f) dot.insertAdjacentHTML('beforebegin', `<img class="frame" src="${esc(q.frame)}" alt="">`); } else f?.remove();
+    const h = (q.song ? act2('song', q.song) : '') + (q.game ? act2('game', q.game) : ''), a = $('.acts2', box); if (a.dataset.h !== h) { a.dataset.h = h; a.innerHTML = h; a.hidden = !h; } pace();
+  }
+  const hm = s => s < 60 ? 'just now' : s < 3600 ? `for ${s / 60 | 0} min` : `for ${s / 3600 | 0} h${s / 60 % 60 >= 1 ? ` ${s / 60 % 60 | 0} min` : ''}`;
+  function pace() { for (const e of $$('.pres .run')) { const from = +e.dataset.from, to = +e.dataset.to, n = Date.now(); if (to) { e.firstElementChild.style.width = clamp((n - from) / (to - from) * 100, 0, 100) + '%'; if (n > to + 1500 && !e.over) { e.over = 1; last = {}; ask?.(); } } else e.textContent = hm(Math.max(0, (n - from) / 1000)); } } // song bar and "for 2 h" move by themselves
   document.addEventListener('visibilitychange', () => { document.hidden || ask?.(); });
   let count = 0;
   async function views(on) { // his own domain only: a free public counter, one hit per visit and none from the panel
@@ -1041,7 +1076,7 @@ const Bio = (() => {
     for (const c of $$('.count[data-at]')) { let at = +c.dataset.at; const now = Date.now(); if (c.hasAttribute('data-yearly') && at) { const d = new Date(at); while (d.getTime() + 864e5 < now) d.setFullYear(d.getFullYear() + 1); at = d.getTime(); }
       const s = Math.max(0, Math.floor((at - now) / 1000)), done = s === 0; const v = [s / 86400 | 0, (s / 3600 | 0) % 24, (s / 60 | 0) % 60, s % 60]; const dl = $('dl', c), h = $('h2', c); dl.hidden = done && at > 0; if (done && at) h.textContent = c.dataset.done; $$('dd', dl).forEach((e, i) => { const t = String(v[i]).padStart(i ? 2 : 1, '0'); if (e.textContent !== t) e.textContent = t; }); }
   }
-  setInterval(() => document.hidden || tick(), 1000);
+  setInterval(() => { if (!document.hidden) { tick(); pace(); } }, 1000);
 
   function end() {
     $('#end').innerHTML = `<svg class="door" viewBox="0 0 210 176" aria-hidden="true"><ellipse cx="105" cy="168" rx="104" ry="9" fill="var(--lamp)" opacity=".16"/><path d="M36 170V8h138v162z" fill="var(--slab)"/><path d="M36 8h138" stroke="var(--edge)" stroke-width="3"/><rect x="46" y="18" width="118" height="28" fill="var(--lamp)"/><text x="105" y="39" text-anchor="middle" font-family="var(--fb),sans-serif" font-weight="800" font-size="20" fill="var(--near)">30</text><rect x="46" y="52" width="57" height="118" fill="var(--lamp)" opacity=".92"/><rect x="107" y="52" width="57" height="118" fill="var(--lamp)" opacity=".92"/><g fill="none" stroke="var(--near)" stroke-width="3"><path d="M46 52h57v118H46zM107 52h57v118h-57z"/><path d="M60 52v118M74 52v118M88 52v118M121 52v118M135 52v118M149 52v118M46 90h57M107 90h57M46 134h57M107 134h57" stroke-width="2.2"/><circle cx="74" cy="112" r="15"/><circle cx="135" cy="112" r="15"/></g><path d="M97 104v18M113 104v18" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/><g fill="var(--near)"><path d="M14 170v-20h16v20z"/><path d="M180 170v-20h16v20z"/></g><g fill="var(--edge)"><circle cx="22" cy="138" r="12"/><circle cx="14" cy="146" r="8"/><circle cx="31" cy="146" r="8"/><circle cx="188" cy="138" r="12"/><circle cx="180" cy="146" r="8"/><circle cx="197" cy="146" r="8"/></g></svg>${site.foot ? `<p data-edit="profile">${esc(site.foot)}</p>` : ''}`;
@@ -1070,7 +1105,7 @@ const Bio = (() => {
   const parts = { look, top, who, blocks, end, fit, player: () => Player.draw(), fx: () => Fx.set() };
   function draw(...p) { if (!p.length) p = ['look', 'top', 'who', 'blocks', 'end', 'player', 'fx']; for (const q of p) { if (q.startsWith('block:')) block(q.slice(6)); else parts[q]?.(); } }
 
-  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way, guild, mine,
+  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way,
     get site() { return site; }, set site(v) { site = v; }, get editing() { return editing; }, set editing(v) { editing = v; } };
 })();
 
@@ -1257,7 +1292,7 @@ const Gate = (() => {
   if (OWN && !DESK && Bio.site.fx?.title !== false && !calm.matches) { const n = '@' + (Bio.site.profile.name || 'me'); let i = n.length, d = -1; setInterval(() => { i += d; if (i <= 1) d = 1; if (i >= n.length + 6) d = -1; document.title = n.slice(0, Math.max(1, i)); }, 330); }
   const fa = document.createElement('link'); fa.rel = 'stylesheet'; fa.href = 'https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/brands.min.css';
   for (const [c, i] of [['x', 'x'], ['a', 'left'], ['z', 'right']]) $(`#box .${c}`).innerHTML = Bio.icon(i);
-  if (OWN && !DESK && Bio.keep.get('panel-key')) { const a = document.createElement('a'); a.id = 'edit'; a.href = 'panel/'; a.innerHTML = Bio.icon('wrench') + 'Edit page'; $('#stage').append(a); } // only on a device that holds the key
+  if (OWN && !DESK && (Bio.keep.get('panel-key') || Bio.keep.get('panel-pass'))) { const a = document.createElement('a'); a.id = 'edit'; a.href = 'panel/'; a.innerHTML = Bio.icon('wrench') + 'Edit page'; $('#stage').append(a); } // only on a device that's logged in
   Bio.draw(); DESK ? Gate.enter(true) : Gate.build(); document.head.append(fa); requestAnimationFrame(frame);
 }
 </script>
@@ -1268,9 +1303,9 @@ const Gate = (() => {
    own: the public page on his own domain. desk: the panel's page there.
 ------------------------------------------------------------------- */
 const toHttps = at => /^https:\/\/[\w.-]+/.test(at || '') ? `if(location.protocol==='http:'&&location.hostname===${JSON.stringify(new URL(at).hostname)})location.replace('https:'+location.href.slice(5))` : '';
-async function guard(...code) { // the browser runs these scripts and no others: a key that can write lives on this address
+async function guard(help, ...code) { // the browser runs these scripts and no others: a key that can write lives on this address
   const h = await Promise.all(code.filter(Boolean).map(async t => `'sha256-${btoa(String.fromCharCode(...new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(t)))))}'`));
-  return `default-src 'none'; base-uri 'none'; form-action 'none'; script-src ${h.join(' ')}; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://discord.com https://cdn.discordapp.com https://api.lanyard.rest https://abacus.jasoncameron.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv`;
+  return `default-src 'none'; base-uri 'none'; form-action 'none'; script-src ${h.join(' ')}; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://i.scdn.co; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://api.lanyard.rest https://abacus.jasoncameron.dev${help ? ' ' + help : ''}; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv`;
 }
 function pageFile({ css, pcss, core, panel, site, own, desk, csp, fontURL }) {
   const e = s => String(s ?? '').replace(/[&<>"]/g, c => '&#' + c.charCodeAt(0) + ';'), p = site.profile, name = p.name || 'My page', at = (site.domain || '').replace(/\/+$/, ''), say = p.bio?.find(Boolean) || `Links, music and more from ${name}`;
@@ -1323,27 +1358,28 @@ ${fonts}
 
 /* ------------------------------------------------------------------
    The control panel on his own domain. The page is a handful of files
-   in his GitHub repo, so getting in means holding a key that may write
-   to that repo, and publishing means committing to it. Nothing here
-   knows a key: he pastes one, and it only ever travels to GitHub.
+   in his GitHub repo, so publishing means committing to it. He gets in
+   with his Discord account: a small helper on his Cloudflare checks
+   it's really him and does the saving. A GitHub key also opens the
+   door, for the first setup or if the helper is ever down.
 ------------------------------------------------------------------- */
 const Desk = (() => {
-  const { $, esc, icon, keep } = Bio, HOME = JSON.parse($('#home').textContent), API = 'https://api.github.com/repos/' + HOME.repo, OWNER = HOME.repo.split('/')[0], NAME = new URL(HOME.at).hostname, DATA = 'panel/site.json', CODE = 'panel/index.html', K = 'panel-key', DAY = 864e5;
-  let key = '', tree = new Map(), seen = {};
+  const { $, esc, icon, keep } = Bio, HOME = JSON.parse($('#home').textContent), API = 'https://api.github.com/repos/' + HOME.repo, OWNER = HOME.repo.split('/')[0], NAME = new URL(HOME.at).hostname, DATA = 'panel/site.json', CODE = 'panel/index.html', K = 'panel-key', P = 'panel-pass', HELP = HOME.door, BORN = location.href.split('#')[0], DAY = 864e5;
+  let key = '', pass = '', owner = null, help = null, tree = new Map(), seen = {}; // key: a GitHub key. pass: a session from the helper, once Discord has said it's him
   const no = (code, message = '', more) => Object.assign(new Error(message || code), { code }, more), wait = ms => new Promise(r => setTimeout(r, ms));
 
   /* ---- GitHub ---- */
   async function api(path, body, { method = body ? 'POST' : 'GET', raw } = {}) {
-    let r; try { r = await fetch(API + path, { method, cache: 'no-store', headers: { Authorization: 'Bearer ' + key, Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', ...(body && { 'Content-Type': 'application/json' }) }, body: body && JSON.stringify(body) }); } catch { throw no('offline'); }
-    if (r.ok) return r.json(); const s = r.status, t = (await r.json().catch(() => ({}))).message || '';
-    throw no(s === 401 ? 'badkey' : s === 429 || /rate limit/i.test(t) ? 'busy' : s === 403 || s === 404 ? 'readonly' : s === 409 || /fast.?forward/i.test(t) ? 'moved' : s === 413 || /too large/i.test(t) ? 'toobig' : 'github', t);
+    let r; try { r = await fetch((pass ? HELP + '/gh' : API) + path, { method, cache: 'no-store', headers: { Authorization: 'Bearer ' + (pass || key), Accept: raw ? 'application/vnd.github.raw+json' : 'application/vnd.github+json', ...(body && { 'Content-Type': 'application/json' }) }, body: body && JSON.stringify(body) }); } catch { throw no(pass ? 'nohelp' : 'offline'); }
+    if (r.ok) return r.json(); const s = r.status, t = (await r.json().catch(() => ({}))).message || ''; if (pass && (s === 401 || s === 424)) throw no(s === 401 ? 'signedout' : 'hubkey', t);
+    throw no(s === 401 ? 'badkey' : s === 429 || /rate limit/i.test(t) ? 'busy' : s === 403 || s === 404 ? 'readonly' : s === 409 || /fast.?forward/i.test(t) ? 'moved' : s === 413 || /too large/i.test(t) ? 'toobig' : s >= 500 ? 'outage' : 'github', t);
   }
   async function look() { // the repo as it is this second
     const at = (await api('/git/ref/heads/' + HOME.branch)).object.sha, base = (await api('/git/commits/' + at)).tree.sha, t = await api(`/git/trees/${base}?recursive=1`);
     tree = new Map(t.tree.filter(f => f.type === 'blob').map(f => [f.path, f])); return { at, base };
   }
   const peek = async () => { const { at } = await look(); if (!tree.has(DATA)) throw no('github', 'the page data is missing'); return api(`/contents/${DATA}?ref=${at}`, null, { raw: true }); };
-  const running = async () => { try { const r = await fetch(location.pathname + location.search, { cache: 'force-cache' }); return r.ok ? await gitSha(new Uint8Array(await r.arrayBuffer())) : ''; } catch { return ''; } }; // which version of the panel this tab is really running: browsers keep old ones for ten minutes
+  const running = async () => { try { const r = await fetch(BORN, { cache: 'force-cache' }); return r.ok ? await gitSha(new Uint8Array(await r.arrayBuffer())) : ''; } catch { return ''; } }; // which version of the panel this tab is really running: browsers keep old ones for ten minutes
   async function pull() { const s = await peek(); seen = { data: tree.get(DATA).sha, code: await running() || tree.get(CODE)?.sha }; await settle(); return s; }
   async function enter(k) { key = k; await api('/git/blobs', { content: 'key check', encoding: 'utf-8' }); return pull(); } // reading is open to all, so only a write proves the key. This one leaves no trace on the page.
 
@@ -1373,28 +1409,55 @@ const Desk = (() => {
   async function online(rev) { for (let i = 0; i < 70; i++) { await wait(i ? 4000 : 12000); try { const r = await fetch('site.json?' + Date.now(), { cache: 'no-store' }); if (r.ok && (await r.json()).rev >= rev) return true; } catch { /* ask again */ } } return false; }
   const stock = used => { const l = [...tree.values()].filter(f => f.path.startsWith('media/') && f.path !== 'media/preview.jpg'); return { files: l.length, bytes: l.reduce((s, f) => s + (f.size || 0), 0), spare: l.filter(f => !used.has(f.path)).map(f => f.path) }; };
 
+  /* ---- the helper on his Cloudflare ---- */
+  const box = n => ({ get() { try { return localStorage.getItem(n) || sessionStorage.getItem(n); } catch { return null; } }, set(v, stay = true) { try { localStorage.removeItem(n); sessionStorage.removeItem(n); if (v) (stay ? localStorage : sessionStorage).setItem(n, v); } catch { /* private mode: this tab only */ } } }), KEY = box(K), PASS = box(P), TRIP = box('panel-trip');
+  async function call(path, body, ms = 20000) { let r, j; try { r = await fetch(HELP + path, { method: body ? 'POST' : 'GET', cache: 'no-store', signal: AbortSignal.timeout(ms), headers: { ...(pass && { Authorization: 'Bearer ' + pass }), ...(body && { 'Content-Type': 'application/json' }) }, body: body && JSON.stringify(body) }); j = await r.json(); } catch { throw no('nohelp'); } if (!r.ok || j.error) throw no(j.error || 'broken', j.message); return j; }
+  const state = async () => help = await call('/state', null, 7000);
+  const setup = async o => help = await call('/setup', { ...o, ...(!pass && key && { github: key }) }); // his GitHub key goes over by itself
+  async function toDiscord(again) { // off to Discord, with a secret only this browser knows, so nobody else can use the answer
+    const rnd = n => btoa(String.fromCharCode(...crypto.getRandomValues(new Uint8Array(n)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), verifier = rnd(48), st = rnd(18), sum = new Uint8Array(await crypto.subtle.digest('SHA-256', new TextEncoder().encode(verifier))), first = !help.ready;
+    TRIP.set(JSON.stringify({ verifier, st, at: Date.now() })); location.href = 'https://discord.com/oauth2/authorize?' + new URLSearchParams({ client_id: help.app, response_type: 'code', redirect_uri: HOME.at + '/panel/', scope: first ? 'identify bot' : 'identify', ...(first && { permissions: 0 }), state: st, code_challenge: btoa(String.fromCharCode(...sum)).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''), code_challenge_method: 'S256', prompt: again || first ? 'consent' : 'none' });
+  }
+  const addBot = () => `https://discord.com/oauth2/authorize?client_id=${help?.app}&scope=bot&permissions=0`;
+
   /* ---- the door ---- */
-  const WHY = { badkey: 'GitHub says this key is wrong or has expired. Make a new one below.', readonly: `This key can't save your page. Make a new one, and in step 2 pick the ${HOME.repo.split('/')[1]} repository.`, busy: 'GitHub wants a break from this connection. Try again in a few minutes.', offline: 'Can\'t reach GitHub. Check your connection and try again.' };
-  const make = 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({ name: `${NAME} panel`, description: `Lets ${NAME}/panel save the page.`, target_name: OWNER, expires_in: 366, contents: 'write' });
-  const session = { get() { try { return sessionStorage.getItem(K); } catch { return null; } }, set(v) { try { v == null ? sessionStorage.removeItem(K) : sessionStorage.setItem(K, v); } catch { /* fine */ } } };
+  const WHY = { badkey: 'GitHub says this key is wrong or has expired. Make a new one.', readonly: `This key can't save your page. Make a new one, and in step 2 pick the ${HOME.repo.split('/')[1]} repository.`, busy: 'GitHub wants a break from this connection. Try again in a few minutes.', offline: 'Can\'t reach GitHub. Check your connection and try again.', outage: 'GitHub isn\'t answering right now. Try again in a few minutes.', signedout: 'You\'ve been logged out. One click and you\'re back.', signed_out: 'You\'ve been logged out. One click and you\'re back.', nohelp: 'Your helper isn\'t answering. Check your connection, or use a GitHub key for now.', cancelled: 'You pressed Cancel on Discord.', lost: 'That login didn\'t start in this browser. Try again.', hubkey: 'The GitHub key your helper uses has expired. Open the panel with a new one and it moves in by itself.' };
+  const make = 'https://github.com/settings/personal-access-tokens/new?' + new URLSearchParams({ name: `${NAME} panel`, description: `Lets ${NAME}/panel save the page.`, target_name: OWNER, expires_in: 'none', contents: 'write' });
   function door(then) {
     if (self !== top) return; // never inside someone else's page
-    const L = document.createElement('div'); L.id = 'lock'; $('#stage').inert = true;
-    L.innerHTML = `<form class="plate">${'<i class="scr"></i>'.repeat(4)}<h1>Control panel</h1><input class="vh" name="username" autocomplete="username" value="${esc(NAME)} panel" tabindex="-1" readonly aria-hidden="true"><label for="lk">Your key</label><input id="lk" name="password" type="password" autocomplete="current-password" spellcheck="false" placeholder="github_pat_…"><p class="err" role="alert"></p><label class="rem"><input type="checkbox" checked><span>Stay signed in on this device</span></label><button class="in"><span>Open the panel</span></button></form>
-      <section class="how"><h2>No key yet?</h2><p>Your page lives in your GitHub, so the key comes from there. It takes a minute and lasts a year.</p><ol><li><a href="${esc(make)}" target="_blank" rel="noopener">Make my key${icon('go')}</a><span>GitHub opens with the form already filled in.</span></li><li><span>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick <b>${esc(HOME.repo)}</b>.</span></li><li><span>Press <b>Generate token</b>, copy it, and paste it into <b>Your key</b>.</span></li></ol></section>`;
-    document.body.append(L); const f = $('form', L), inp = $('#lk', L), err = $('.err', L), go = $('.in', L), stay = $('.rem input', L);
-    const busy = on => { go.disabled = on; $('span', go).textContent = on ? 'Checking…' : 'Open the panel'; L.classList.toggle('busy', on); };
+    const q = new URLSearchParams(location.search); if (location.search) history.replaceState(null, '', location.pathname);
+    const L = document.createElement('div'); L.id = 'lock'; L.className = 'wait'; $('#stage').inert = true;
+    L.innerHTML = `<form class="plate">${'<i class="scr"></i>'.repeat(4)}<h1>Control panel</h1>
+      <div class="dc"><button type="button" class="in blurple"><i class="fa-brands fa-discord" aria-hidden="true"></i><span>Log in with Discord</span></button><p>Only the owner's account opens this door.</p></div>
+      <div class="ky"><input class="vh" name="username" autocomplete="username" value="${esc(NAME)} panel" tabindex="-1" readonly aria-hidden="true"><label for="lk">Your GitHub key</label><input id="lk" name="password" type="password" autocomplete="current-password" spellcheck="false" placeholder="github_pat_…"><label class="rem"><input type="checkbox" checked><span>Stay signed in on this device</span></label><button class="in"><span>Open the panel</span></button></div>
+      <p class="hold">Opening…</p><p class="err" role="alert"></p><button type="button" class="swap"></button></form>
+      <section class="how"><h2>No key yet?</h2><p>Your page lives in your GitHub, so the key comes from there. You need it this once, then it's just Discord.</p><ol><li><a href="${esc(make)}" target="_blank" rel="noopener">Make my key${icon('go')}</a><span>GitHub opens with the form already filled in.</span></li><li><span>Under <b>Repository access</b>, choose <b>Only select repositories</b> and pick <b>${esc(HOME.repo)}</b>.</span></li><li><span>Press <b>Generate token</b>, copy it, and paste it into <b>Your GitHub key</b>.</span></li></ol></section>`;
+    document.body.append(L); const f = $('form', L), inp = $('#lk', L), err = $('.err', L), go = $('.ky .in', L), dc = $('.blurple', L), swap = $('.swap', L), stay = $('.rem input', L); let other = false;
+    const show = (way, why) => { L.className = way; swap.hidden = !help?.ready; swap.textContent = way === 'ky' ? 'Back to Discord login' : 'Use a GitHub key instead'; err.textContent = why ? WHY[why.code] || why.message || 'Something went wrong. Try again in a minute.' : ''; if (matchMedia('(hover:hover)').matches) (way === 'ky' ? inp : dc).focus({ preventScroll: true }); };
+    const front = why => show(help?.ready ? 'dc' : 'ky', why), inside = (s, how) => { $('#stage').inert = false; L.classList.add('open'); setTimeout(() => L.remove(), Bio.calm.matches ? 0 : 420); then(s, how); };
     async function tryKey(k, kept) {
       err.textContent = ''; if (!k) { err.textContent = 'Paste your key first.'; return inp.focus(); } if (!/^(github_pat_|gh[a-z]_)\w{16,}$/.test(k)) { err.textContent = 'That isn\'t a GitHub key. It starts with github_pat_ and is quite long.'; return inp.select(); }
-      busy(true); try { const s = await enter(k); if (!kept) { keep.set(K, stay.checked ? k : null); session.set(stay.checked ? null : k); } $('#stage').inert = false; L.classList.add('open'); setTimeout(() => L.remove(), Bio.calm.matches ? 0 : 420); then(s); }
-      catch (e) { key = ''; busy(false); if (kept && e.code !== 'offline' && e.code !== 'busy') { keep.set(K, null); session.set(null); } err.textContent = WHY[e.code] || `GitHub answered with an error${e.message ? `: ${e.message}` : ''}. Try again in a minute.`; if (kept && !inp.value) inp.value = e.code === 'offline' || e.code === 'busy' ? k : ''; inp.focus(); }
+      go.disabled = true; $('span', go).textContent = 'Checking…';
+      try { const s = await enter(k); if (!kept) KEY.set(k, stay.checked); await (help || state().catch(() => null)); inside(s, 'key'); if (help?.ready) setup({}).catch(() => { }); } // the helper gets the newer key too
+      catch (e) { key = ''; go.disabled = false; $('span', go).textContent = 'Open the panel'; const soft = e.code !== 'badkey' && e.code !== 'readonly'; if (kept && !soft) KEY.set(null); if (kept) { if (!help) await state().catch(() => null); if (!soft && help?.ready) return front(); } show('ky', e); if (kept && soft) inp.value = k; }
     }
-    f.addEventListener('submit', e => { e.preventDefault(); tryKey(inp.value.trim()); });
+    async function answer() { // back from Discord
+      let t = null; try { t = JSON.parse(TRIP.get()); } catch { /* none */ } TRIP.set(null); if (q.get('error')) throw no('cancelled'); if (!t || t.st !== q.get('state') || Date.now() - t.at > 9e5) throw no('lost');
+      const k = KEY.get(), r = await call('/login', { code: q.get('code'), verifier: t.verifier, ...(k && { github: k }) }); pass = r.session; owner = r.owner; PASS.set(pass); KEY.set(null); key = ''; const s = await pull(); await state().catch(() => null); inside(s, 'discord');
+    }
+    async function return_() { pass = PASS.get(); const s = await pull(); call('/renew', {}).then(r => { pass = r.session; owner = r.owner; PASS.set(pass); }).catch(() => { }); await state().catch(() => null); inside(s, 'discord'); }
+    f.addEventListener('submit', e => { e.preventDefault(); if (L.classList.contains('ky')) tryKey(inp.value.trim()); }); swap.addEventListener('click', () => show(L.className === 'ky' ? 'dc' : 'ky'));
+    dc.addEventListener('click', async () => { dc.disabled = true; $('span', dc).textContent = 'Off to Discord…'; await toDiscord(other).catch(e => { dc.disabled = false; show('dc', e); }); });
     fetch('site.json', { cache: 'no-cache' }).then(r => r.json()).then(s => { if (!Bio.editing && s?.profile) { Bio.site = s; Bio.draw(); World.redo(); } }).catch(() => { }); // his page, out of focus behind the door
-    const k = keep.get(K) || session.get(); if (k) tryKey(k, true); else if (matchMedia('(hover:hover)').matches) inp.focus({ preventScroll: true });
+    (async () => {
+      const k = KEY.get(); if (q.get('code') || q.get('error')) { try { return await answer(); } catch (e) { pass = ''; other = e.code === 'not_owner'; await state().catch(() => null); if (k && !help?.ready) { await tryKey(k, true); if (Bio.editing) Bio.toast(WHY[e.code] || e.message, 8000); return; } return front(e); } }
+      if (PASS.get()) { try { return await return_(); } catch (e) { pass = ''; if (e.code === 'signedout') PASS.set(null); await state().catch(() => null); if (!(k && e.code !== 'signedout')) return front(e); } }
+      if (k) return tryKey(k, true); try { await state(); front(); } catch (e) { show('ky', e); }
+    })();
   }
-  const lock = () => { keep.set(K, null); session.set(null); location.reload(); };
-  return { HOME, NAME, door, lock, pull, peek, put, save, online, stock };
+  const leave = () => { KEY.set(null); PASS.set(null); location.reload(); };
+  async function leaveAll() { const r = await call('/lock', {}); pass = r.session; PASS.set(pass); }
+  return { HOME, NAME, door, leave, leaveAll, pull, peek, put, save, online, stock, state, setup, toDiscord, addBot, make, get by() { return pass ? 'discord' : 'key'; }, get owner() { return owner; }, get help() { return help; } };
 })();
 
 /* ------------------------------------------------------------------
@@ -1486,7 +1549,7 @@ const Desk = (() => {
       ${F.pick('profile.fx', 'Name style', [['sign', 'Rooftop sign'], ['plain', 'Plain'], ['glow', 'Glow'], ['outline', 'Outline'], ['shine', 'Shine'], ['glitch', 'Glitch']], 'sign')}${F.flag('profile.beat', 'Music ring around the picture', '', 1)}
       <h3>Bio</h3>${F.list('profile.bio', q => `<div class="fd"><input type="text" id="${fid(q)}" data-p="${q}" value="${esc(get(q))}" aria-label="Bio line"></div>`, { add: 'Add a line', make: () => '' })}${F.flag('profile.type', 'Type it out letter by letter', 'With several lines it types them one after the other.', 1)}${T('profile.place', 'Location')}
       <h3>Badges</h3>${F.list('profile.badges', (q, b) => T(q + '.label', 'Name') + (b.img ? '' : `<div class="ics" role="radiogroup" aria-label="Icon">${badgeIcons.map(n => `<button role="radio" aria-checked="${b.icon === n}" aria-label="${n}" data-a="set" data-p="${q}.icon" data-v="${J(n)}">${icon(n)}</button>`).join('')}</div>`) + F.media(q + '.img', 'Your own icon'), { add: 'Add a badge', make: () => ({ id: uid(), icon: 'star', label: 'New badge' }) })}
-      <h3>Discord card</h3>${F.flag('profile.discord.on', 'Show it')}${draft.profile.discord?.on ? T('profile.discord.name', 'Username', { hint: 'Tapping the card copies this.' }) + T('profile.discord.note', 'Line under it') + status() + F.media('profile.discord.avatar', 'Picture', 'image', desk ? 'Leave it empty to use your Discord picture' : '') : ''}
+      <h3>Discord card</h3>${F.flag('profile.discord.on', 'Show it')}${draft.profile.discord?.on ? T('profile.discord.name', 'Username', { hint: 'Tapping the card copies this.' }) + status() + T('profile.discord.note', desk ? 'Line when you\'re offline' : 'Line under it') + F.media('profile.discord.avatar', 'Picture', 'image', desk ? 'Empty means your Discord picture, frame included' : '') : ''}
       <h3>Bottom of the page</h3>${T('foot', 'Last line', { ph: 'Leave empty to hide it' })}`,
     blocks: () => open === '+' ? `<div class="bh"><button class="ib" data-a="back" aria-label="Back to your widgets">${icon('left')}</button><b>Add a widget</b></div><div class="pk">${Object.keys(W).map(t => `<button data-a="new" data-t="${t}">${mini(t)}<b>${W[t].n}</b><small>${W[t].d}</small></button>`).join('')}</div>` : open ? editor() : `<button class="addw" data-a="picker">${icon('plus')}Add a widget</button>${starters()}
       ${draft.blocks.length ? `<ul class="its" data-list="blocks">${draft.blocks.map((b, i) => `<li class="it ${b.hide ? 'hid' : ''}"><button class="grip" data-a="grip" aria-label="Move ${esc(nameOf(b))}. Use the up and down arrow keys.">${icon('grip')}</button><button class="bk" data-a="open" data-id="${b.id}"><span class="th">${faceOf(b)}</span><span><b>${esc(nameOf(b))}</b><small>${W[b.type]?.n || ''}${b.half ? ', half width' : ''}${b.hide ? ', hidden' : ''}${b.from || b.until ? ', scheduled' : ''}</small></span></button><span class="acts"><button class="ib" data-a="set" data-p="blocks.${b.id}.hide" data-v="${!b.hide}" aria-label="${b.hide ? 'Show' : 'Hide'} ${esc(nameOf(b))}">${icon(b.hide ? 'eyeoff' : 'eye')}</button><button class="ib" data-a="del" data-p="blocks" data-i="${i}" aria-label="Delete ${esc(nameOf(b))}">${icon('trash')}</button></span></li>`).join('')}</ul><small>Drag the dots to reorder. You can also click anything on the page to edit it.</small>` : '<div class="empty">Nothing here yet. Add your first widget.</div>'}`,
@@ -1507,25 +1570,34 @@ const Desk = (() => {
     go: () => desk ? `${clash ? CLASH[clash] : ''}<h3>Publish</h3><small>Visitors only see a change after you press Publish, and it goes live about a minute later. Your draft saves itself in this browser.</small><div class="stack"><button class="big go" data-a="publish" ${dirty() ? '' : 'disabled'}>${icon('send')}${dirty() ? 'Publish changes' : coming ? 'Going live…' : 'Everything is live'}</button><a class="big" href="${esc(desk.HOME.at)}/?v=${live.rev}" target="_blank" rel="noopener">${icon('eye')}View your page</a>${dirty() ? `<button class="big bad" data-a="toss" data-sure="Press again to throw it away">${icon('undo')}Throw away the draft</button>` : ''}</div>
       <h3>Backup</h3><div class="two"><button class="mid" data-a="backup">${icon('save')}Save a copy</button><button class="mid" data-a="restore">${icon('load')}Load a copy</button></div>
       <h3>Storage</h3><div id="use"></div>
-      <h3>This device</h3><small>Locking forgets your key here. To kill a key everywhere, delete it in <a href="https://github.com/settings/personal-access-tokens" target="_blank" rel="noopener">your GitHub settings</a>.</small><button class="big" style="width:100%" data-a="lock">${icon('lock')}Lock the panel</button>` : `<h3>Publish</h3><small>Visitors only see a change after you press Publish. Your draft saves itself in this browser.</small><div class="stack"><button class="big go" data-a="publish" ${dirty() ? '' : 'disabled'}>${icon('send')}${dirty() ? 'Publish changes' : 'Everything is live'}</button><claude-share hidden><button class="big" style="width:100%">${icon('share')}Share the page</button></claude-share>${dirty() ? `<button class="big bad" data-a="toss" data-sure="Press again to throw it away">${icon('undo')}Throw away the draft</button>` : ''}</div>
+      <h3>Login</h3>${desk.by === 'discord' ? `<small>You're in with Discord${desk.owner ? ` as ${esc(desk.owner.name)}` : ''}.</small><div class="stack"><button class="big" data-a="leave">${icon('lock')}Log out</button><button class="big" data-a="leaveall" data-sure="Press again to log out every other device">Log out everywhere else</button></div>` : `<small>You opened it with your GitHub key.${desk.help?.ready ? ' Next time, one click on Discord does it.' : ''}</small><div class="stack">${desk.help && !desk.help.ready ? `<button class="big go" data-a="connect">Switch to Discord login</button>` : ''}<button class="big" data-a="leave">${icon('lock')}Log out</button></div>`}` : `<h3>Publish</h3><small>Visitors only see a change after you press Publish. Your draft saves itself in this browser.</small><div class="stack"><button class="big go" data-a="publish" ${dirty() ? '' : 'disabled'}>${icon('send')}${dirty() ? 'Publish changes' : 'Everything is live'}</button><claude-share hidden><button class="big" style="width:100%">${icon('share')}Share the page</button></claude-share>${dirty() ? `<button class="big bad" data-a="toss" data-sure="Press again to throw it away">${icon('undo')}Throw away the draft</button>` : ''}</div>
       <h3>Put it on your own domain</h3><small>Downloads your page as plain files for GitHub Pages, Cloudflare Pages, Netlify or your own server. No build step.</small>${T('domain', 'Address it will live at', { ph: 'https://adondada.com/bio', hint: 'Needed for the preview picture when someone shares your link.' })}<button class="big" style="width:100%" data-a="zip">${icon('save')}Download the site (.zip)</button><div class="note" style="margin-top:12px"><b>What only works there</b>Live Discord status, the view counter, the typing browser tab, and YouTube or Spotify playing inside the page. claude.ai doesn't let a page talk to other sites.</div>
       <h3>Backup</h3><div class="two"><button class="mid" data-a="backup">${icon('save')}Save a copy</button><button class="mid" data-a="restore">${icon('load')}Load a copy</button></div>
       <h3>Storage</h3><div id="use"><small>Checking…</small></div>`
   };
-  /* ---- live Discord status ---- */
-  let found = null; // the last look at his Discord server
-  function status() {
-    const d = draft.profile.discord, w = Bio.way(d), idh = 'Discord ID', join = 'https://discord.gg/UrXF2cfJ7F'; if (!desk) return T('profile.discord.id', idh, { ph: '18-digit number', hint: 'Turns on your live status on your own domain. You also need to join the Lanyard Discord server once.' });
-    return F.seg('profile.discord.live', 'Live status', [['', 'Off'], ['server', 'My own server'], ['lanyard', 'Lanyard']], w) + (w === 'server' ? `<div class="note"><b>No Discord application needed</b>Shows whether you're online, away or busy, and the game you're in. It can run five minutes behind.<ol><li>In Discord on your computer, press the + under your servers and choose Create My Own. Keep it to yourself, nobody has to join.</li><li>Open its Server Settings, go to Engagement, and switch on Server Widget.</li><li>Copy the Server ID from there and paste it here.</li></ol></div>${T('profile.discord.guild', 'Server ID', { ph: '19-digit number' })}<button class="mid ${d.guild && !d.who ? 'go' : ''}" data-a="lookup" style="margin-bottom:14px">${icon('eye')}Check it</button>${finding(d)}`
-      : w === 'lanyard' ? `<div class="note"><b>A free service run by someone else</b>Adds your custom status and Spotify, and updates right away. It only sees people who are in its Discord server, so you join that once: <a href="${join}" target="_blank" rel="noopener">open the invite</a>.</div>${T('profile.discord.id', idh, { ph: '18-digit number' })}` : '');
+  /* ---- his Discord ---- */
+  const plug = () => Object.assign(draft.profile.discord ||= {}, { on: true, live: 'bot' });
+  const dcs = () => { const h = desk.help, live = Bio.way(draft.profile.discord || {}) === 'bot'; // how the connection is doing, in one note
+    if (live && h.off === 'token') return `<div class="note bad"><b>Discord stopped accepting your bot token</b>That happens after Reset Token. Paste the new one and your status is back.<div class="rw"><button class="mid go" data-a="connect">Paste a new token</button></div></div>`;
+    if (live && h.off === 'intent') return `<div class="note bad"><b>One switch is off on Discord</b>In your app open Bot and turn on Presence Intent. Without it Discord won't say what you're up to.<div class="rw"><a class="mid go" href="https://discord.com/developers/applications" target="_blank" rel="noopener">Developer Portal${icon('go')}</a></div></div>`;
+    return `<div class="note ok">${icon('check')}Discord is connected.${live && h.heard && !h.server ? ` One thing left: your bot needs to share a server with you to see your status. Any server you run will do.<div class="rw"><a class="mid go" href="${esc(desk.addBot())}" target="_blank" rel="noopener">Add it to a server</a></div>` : ''}</div>`; };
+  if (desk) Bio.heard = q => { const h = desk.help, e = $('#dcs'); if (!h || q.stale || q.off === 'setup') return; Object.assign(h, q.off ? { off: q.off } : { off: '', heard: true, server: q.server !== false }); if (e && draft && e.dataset.h !== (e.dataset.h = dcs())) e.innerHTML = e.dataset.h; }; // every live answer keeps it honest
+  function status() { // the part under "Discord card"
+    if (!desk) return T('profile.discord.id', 'Discord ID', { ph: '18-digit number', hint: 'Turns on your live status on your own domain. You also need to join the Lanyard Discord server once.' });
+    const h = desk.help, d = draft.profile.discord; if (!h?.ready) return `<div class="note"><b>Show your live status</b>Online or not, your custom status, your song and your game.<div class="rw"><button class="mid go" data-a="connect">${icon('chain')}Connect Discord</button></div></div>`;
+    return `<div id="dcs">${dcs()}</div>
+      ${F.seg('profile.discord.live', 'Live status', [['bot', 'On'], ['', 'Off']], Bio.way(d))}${Bio.way(d) === 'bot' ? F.flag('profile.discord.s_note', 'Custom status', 'Not showing? Discord hides it from apps while your Profile Privacy is Friends Only.', 1) + F.flag('profile.discord.s_song', 'What I\'m listening to', '', 1) + F.flag('profile.discord.s_game', 'What I\'m playing', '', 1) : ''}`;
   }
-  const chip = m => `<img src="${esc(m.avatar_url)}" alt=""><span><b>${esc(m.username)}</b><small>${esc(Bio.MOOD[m.status] || m.status)}${m.game?.name ? `, playing ${esc(m.game.name)}` : ''}</small></span>`;
-  const finding = d => !found ? d.who ? `<div class="note ok">${icon('check')}Set up for ${esc(d.who)}.</div>` : '' : found.bad ? `<div class="note bad">${esc(found.bad)}</div>` : found.me ? `<div class="note ok"><b>Found you</b><div class="me">${chip(found.me)}</div></div>` : found.l.length ? `<div class="note"><b>Which one is you?</b>${found.l.slice(0, 12).map((m, i) => `<button class="me" data-a="iam" data-i="${i}">${chip(m)}</button>`).join('')}</div>` : '<div class="note bad">The widget works, but it shows nobody online. Set yourself to Online in Discord (Invisible doesn\'t count), give it five minutes, then check again.</div>';
-  async function lookup() {
-    const id = String(draft.profile.discord.guild || '').trim(); found = null; if (!/^\d{17,20}$/.test(id)) { found = { bad: 'A Server ID is 17 to 20 digits and nothing else.' }; return paint(); } say('Asking Discord…');
-    try { const l = await Bio.guild(id), me = Bio.mine(l, draft.profile.discord.who); found = { l, me }; if (me) await iam(me); } catch (e) { found = { bad: e.code === 50004 ? 'That server\'s widget is still off. Switch on Server Widget in its settings, then check again.' : e.code === 10004 ? 'Discord doesn\'t know that ID. Copy the Server ID from the same page as the widget switch.' : 'Discord didn\'t answer. Try again in a minute.' }; } say(''); paint();
-  }
-  async function iam(m) { const d = draft.profile.discord; let face = d.face; try { const b = await (await fetch(m.avatar_url)).blob(); if (/^image\//.test(b.type)) face = await store(b, b.type, 'Discord picture', { quiet: 1 }); } catch { /* the live one still shows while he's online */ } if (d.who === m.username && JSON.stringify(d.face) === JSON.stringify(face)) return; snap(); Object.assign(d, { who: m.username, face }); touch('profile.discord'); save(); }
+  let phase = '', trouble = ''; // the setup page: what's being checked, and what went wrong
+  const SETUP = { bot_shape: 'That isn\'t a bot token. It\'s on the Bot page, behind Reset Token.', bot_wrong: 'Discord doesn\'t accept that token. Press Reset Token again and copy the new one.', discord_busy: 'Discord didn\'t answer. Try again in a minute.', github_expired: 'The GitHub key you opened the panel with has expired. Log out, then come back in with a new one.', github_readonly: 'The GitHub key you opened the panel with can\'t save the page.', nohelp: 'Your helper isn\'t answering. Check your connection and try again.' };
+  const tick2 = on => `<i class="ck${on ? ' on' : ''}">${on ? icon('check') : ''}</i>`;
+  const DOOR = () => { const h = desk.help || {}, back = desk.HOME.at + '/panel/', ok = h.bot && h.redirect !== false; return `<div class="bh"><button class="ib" data-a="skip" aria-label="Back to the panel">${icon('left')}</button><b>Log in with Discord</b></div>
+      <small style="margin:-4px 0 16px">Set it up once. After that, one click opens this panel on any device, and your live status shows on the page.</small>
+      <ol class="steps"><li>${tick2(h.bot)}<div><b>Make your Discord app</b><small>Press New Application and name it ${esc(desk.NAME)}. That's the name you'll see when you log in. Already did? Next.</small><a class="mid" href="https://discord.com/developers/applications" target="_blank" rel="noopener">Developer Portal${icon('go')}</a></div></li>
+      <li>${tick2(h.bot)}<div><b>Paste its bot token</b><small>In your app open Bot, press Reset Token and copy it. It goes straight to your own helper and is never shown again.</small><form class="tok"><input id="tok" type="password" autocomplete="off" spellcheck="false" placeholder="${h.bot ? 'Connected. Paste to replace it' : 'Bot token'}" aria-label="Bot token"><button class="mid ${h.bot ? '' : 'go'}">${phase === 'bot' ? 'Checking…' : 'Connect'}</button></form></div></li>
+      <li>${tick2(h.bot && h.redirect)}<div><b>Tell Discord the way back</b><small>In your app open OAuth2, press Add Redirect, paste this and save.</small><button class="mid copyme" data-a="copyback" data-v="${esc(back)}">${icon('copy')}<code>${esc(back)}</code></button>${h.bot && h.redirect === false ? `<button class="mid" data-a="recheck">${phase === 'check' ? 'Checking…' : 'I saved it, check again'}</button>` : ''}</div></li>
+      <li>${tick2(h.ready)}<div><b>Log in</b><small>Discord asks which server your bot should sit in. Pick any server you run, or make an empty one first with the + in Discord. That's how it sees your status, and it can't do anything there.</small><button class="big blurple" data-a="todiscord" ${ok ? '' : 'disabled'}><i class="fa-brands fa-discord"></i>Log in with Discord</button></div></li></ol>${trouble ? `<div class="note bad" role="alert">${esc(trouble)}</div>` : ''}`; };
+  async function wire(what, o = {}) { phase = what; trouble = ''; paint(); try { const r = await desk.setup(o); if (what === 'check' && r.redirect === false) trouble = 'Discord doesn\'t have it yet. Check it\'s exactly that address, and that you pressed Save Changes.'; else if (r.presence === false) trouble = 'One switch is off: in your app open Bot and turn on Presence Intent, then connect again.'; } catch (e) { trouble = SETUP[e.code] || e.message; } phase = ''; paint(); }
 
   const thumbs = {}; const thumb = s => thumbs[s] ??= Scene.still(s, 180, 126, 0, 4).toDataURL('image/webp', .85);
   function editor() {
@@ -1536,7 +1608,7 @@ const Desk = (() => {
   function paint(top) {
     if (!box) return; const y = top ? 0 : pb.scrollTop, ops = $$('details', pb).map(d => d.open);
     $$('.tabs button', box).forEach(b => { const on = b.dataset.t === tab; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; }); B.classList.toggle('on-music', tab === 'music');
-    pb.innerHTML = PAGES[tab](); if (!top) $$('details', pb).forEach((d, i) => { if (ops[i]) d.open = true; }); pb.scrollTop = y; if (tab === 'look') Bio.fonts(...Object.keys(FONTS)); if (tab === 'go') usage(); head(); spot();
+    pb.innerHTML = tab === 'door' ? DOOR() : PAGES[tab](); if (!top) $$('details', pb).forEach((d, i) => { if (ops[i]) d.open = true; }); pb.scrollTop = y; if (tab === 'look') Bio.fonts(...Object.keys(FONTS)); if (tab === 'go') usage(); head(); spot();
   }
   function head() { if (!box) return; const d = dirty(); $('.ph', box).classList.toggle('dirty', d); $('.ph small', box).textContent = working || (d ? 'Changes not published yet' : coming ? 'Saved. Going live in a minute' : 'Everything is live'); $('[data-a=undo]', box).disabled = !past.length; $('[data-a=redo]', box).disabled = !next.length; const b = $('.pf [data-a=publish]', box); b.disabled = !d || !!working; }
   const spot = () => { $$('.now').forEach(e => e.classList.remove('now')); if (open && open !== '+') $(`.cell[data-id="${CSS.escape(open)}"]`)?.classList.add('now'); };
@@ -1593,9 +1665,9 @@ const Desk = (() => {
   const uses = o => { const s = new Set(); JSON.stringify(o, (k, v) => { if (v && typeof v === 'object' && v.f) s.add(v.f); return v; }); return s; }, bin = async b => new Uint8Array(await b.arrayBuffer());
   let clash = '', coming = 0;
   const CLASH = { elsewhere: '<div class="note"><b>This page was changed somewhere else</b>Something newer went out after you opened the panel. Your draft is safe.<div class="rw"><button class="mid go" data-a="over">Publish mine over it</button><button class="mid" data-a="theirs">Load the newer one</button></div></div>', newer: '<div class="note"><b>The panel itself got an update</b>Reload to get it, then publish. Your draft stays. If this comes back, give it a minute.<div class="rw"><button class="mid go" data-a="reload">Reload</button></div></div>' };
-  const OOPS = { badkey: 'GitHub says your key has expired or was deleted. Your draft is safe. Lock the panel under Publish, then make a new key.', readonly: 'Your key isn\'t allowed to save this page any more. Your draft is safe. Lock the panel under Publish, then make a new key.', busy: 'GitHub wants a break. Your draft is safe, so press Publish again in a few minutes.', offline: 'Can\'t reach GitHub. Your draft is safe, so check your connection and try again.', toobig: 'GitHub refused a file for being too big. Swap it for a smaller one.' };
+  const OOPS = { badkey: 'GitHub says your key has expired or was deleted. Your draft is safe. Log out under Publish, then make a new key.', readonly: 'Your key isn\'t allowed to save this page any more. Your draft is safe. Log out under Publish, then make a new key.', signedout: 'You\'ve been logged out. Your draft is safe, so log in again and publish.', nohelp: 'Your helper isn\'t answering. Your draft is safe, so check your connection and try again.', hubkey: 'The GitHub key your helper uses has expired. Your draft is safe. Log out under Publish, then come in once with a new key and it moves over by itself.', busy: 'GitHub wants a break. Your draft is safe, so press Publish again in a few minutes.', offline: 'Can\'t reach GitHub. Your draft is safe, so check your connection and try again.', outage: 'GitHub isn\'t answering right now. Your draft is safe, so press Publish again in a few minutes.', toobig: 'GitHub refused a file for being too big. Swap it for a smaller one.' };
   async function pack(full) { // what goes online: the public page without hidden widgets, and the panel's own copy with everything
-    const site = clone(full), o = own(), t = s => new TextEncoder().encode(s); delete site.library; site.blocks = site.blocks.filter(b => !b.hide); const html = pageFile({ css: o.css, core: o.core, fontURL: o.fontURL, site, csp: await guard(toHttps(site.domain), o.core), own: { card: 'media/preview.jpg', icon: 'icon.png' } });
+    const site = clone(full), o = own(), t = s => new TextEncoder().encode(s); delete site.library; site.blocks = site.blocks.filter(b => !b.hide); if (Bio.way(site.profile.discord || {}) === 'bot') site.profile.discord.door = desk.HOME.door; const html = pageFile({ css: o.css, core: o.core, fontURL: o.fontURL, site, csp: await guard(desk.HOME.door, toHttps(site.domain), o.core), own: { card: 'media/preview.jpg', icon: 'icon.png' } });
     return { used: uses(full), files: [['index.html', t(html)], ['panel/site.json', t(JSON.stringify(full, null, 1) + '\n')], ['media/preview.jpg', await bin(await card(site))], ['icon.png', await emblem(site)]] };
   }
   async function ship(force) { // on his own domain: commit, then wait until GitHub has put it online
@@ -1669,7 +1741,8 @@ const Desk = (() => {
     door: () => { const g = $('#gate'); shut(true); B.classList.add('gated'); World.set(1e4); Gate.again(() => start({ tab: 'fx' })); g.focus(); },
     backup: () => give(`${(draft.profile.name || 'page').replace(/[^\w-]+/g, '-')}-backup.json`, JSON.stringify(draft, null, 1)),
     toss: e => sure(e, () => { snap(); draft = clone(live); Bio.site = draft; Bio.draw(); World.redo(); save(); paint(); toast('Back to what visitors see.'); }), sweep: e => sure(e, async () => { const A2 = await cap('assets'), l = $('#use', pb).spare || []; say('Deleting…'); for (const id of l) try { await A2.delete(id); } catch (x) { toast(why(x), 5000); break; } draft.library = (draft.library || []).filter(m => !l.includes(m.a)); say(''); save(); usage(); }),
-    lookup, iam: async e => { const m = found.l[+e.dataset.i]; found.me = m; say('Saving…'); await iam(m); say(''); paint(); }, over: () => ship(true), reload: () => location.reload(), lock: () => desk.lock(),
+    connect: () => { trouble = ''; tab = 'door'; open = ''; paint(true); }, skip: () => { tab = 'blocks'; paint(true); }, recheck: () => wire('check'), copyback: async e => { toast(await Bio.copy(e.dataset.v) ? 'Copied. Now paste it in Discord.' : 'Couldn\'t copy it. Select it and copy it by hand.'); },
+    todiscord: async e => { e.disabled = true; flush(); if (desk.help.redirect === null || !desk.help.redirect) { await wire('check'); if (trouble) return; } desk.toDiscord().catch(x => { trouble = x.message; paint(); }); }, leave: () => { flush(); desk.leave(); }, leaveall: e => sure(e, async () => { try { await desk.leaveAll(); toast('Done. Every other device has to log in again.'); } catch (x) { toast(OOPS[x.code] || x.message || 'That didn\'t work. Try again.', 5000); } paint(); }), over: () => ship(true), reload: () => location.reload(),
     theirs: async () => { say('Loading…'); try { const s = await desk.pull(); snap(); live = clone(s); draft = clone(s); clash = ''; Bio.site = draft; Bio.draw(); World.redo(); save(); toast('Loaded the newer version. The undo arrow brings your draft back.', 4500); } catch (e) { toast(OOPS[e.code] || 'That didn\'t load. Try again.', 6000); } say(''); paint(true); },
     tidy: () => { snap(); const u = uses({ ...draft, library: 0 }); draft.library = (draft.library || []).filter(m => u.has(m.f)); save(); paint(); toast('They go with your next publish. The undo arrow brings them back.', 4200); },
     goto: e => { const [a, id] = e.dataset.g.split('.'); if (id) show(id); else { tab = a; open = ''; paint(true); } }, tips: () => { keep.set('tips-off', 1); paint(); }, grip: () => { }
@@ -1685,7 +1758,7 @@ const Desk = (() => {
     Bio.site = draft; Bio.editing = true; if (!Gate.open) Gate.enter(true); Player.pause(); B.classList.add('editing'); $('#edit')?.setAttribute('hidden', '');
     box = document.createElement('aside'); box.id = 'panel'; box.setAttribute('aria-label', 'Control panel');
     box.innerHTML = `<button class="grab" data-a="size" aria-label="Make the panel taller or shorter"></button><header class="ph"><div><b>Control panel</b><small role="status"></small></div><button class="ib" data-a="undo" aria-label="Undo">${icon('undo')}</button><button class="ib" data-a="redo" aria-label="Redo">${icon('redo')}</button><button class="ib" data-a="close" aria-label="Close the control panel">${icon('x')}</button></header><nav class="tabs" role="tablist" aria-label="Sections">${Object.entries(TABS).map(([k, [n, i]]) => `<button role="tab" data-a="tab" data-t="${k}">${icon(i)}${n}</button>`).join('')}</nav><div class="pb" role="tabpanel" tabindex="-1"></div><footer class="pf"><button class="big go" data-a="publish">${icon('send')}Publish changes</button></footer>`;
-    B.append(box); pb = $('.pb', box); box.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b && A[b.dataset.a]) A[b.dataset.a](b); }); box.addEventListener('input', input); box.addEventListener('change', input);
+    B.append(box); pb = $('.pb', box); box.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b && A[b.dataset.a]) A[b.dataset.a](b); }); box.addEventListener('input', input); box.addEventListener('change', input); box.addEventListener('submit', e => { e.preventDefault(); const v = $('#tok', box)?.value.trim(); if (!v) return $('#tok', box)?.focus(); wire('bot', { bot: v }); });
     box.addEventListener('pointerdown', e => { const g = e.target.closest('.grip'); if (g && e.button === 0) lift(e, g); });
     box.addEventListener('keydown', e => { const g = e.target.closest('.grip'), t = e.target.closest('[role=tab]'), r = e.target.closest('[role=radio]'); if (g && /^Arrow(Up|Down)$/.test(e.key)) { e.preventDefault(); const ul = g.closest('ul'), i = [...ul.children].indexOf(g.closest('.it')), n = i + (e.key === 'ArrowUp' ? -1 : 1), p = ul.dataset.list; move(p, i, n); $$(`[data-list="${CSS.escape(p)}"]>.it>.grip`, pb)[clamp(n, 0, get(p).length - 1)]?.focus(); } else if ((t || r) && /^Arrow/.test(e.key)) { const l = [...(t || r).parentElement.children].filter(q => q.matches('button')), n = l[(l.indexOf(t || r) + (/Right|Down/.test(e.key) ? 1 : l.length - 1)) % l.length]; e.preventDefault(); n.focus(); if (t) { n.click(); $('[aria-selected=true]', box).focus(); } } });
     for (const n of ['dragover', 'drop', 'dragleave']) box.addEventListener(n, e => { const m = e.target.closest('.md'); if (n !== 'dragleave' && e.dataTransfer?.types.includes('Files')) e.preventDefault(); if (!m) return; m.classList.toggle('over', n === 'dragover'); if (n === 'drop' && e.dataTransfer.files[0]) one(m.dataset.drop, m.dataset.kind, e.dataTransfer.files[0]); });
@@ -1705,7 +1778,11 @@ const Desk = (() => {
     if (after && after.rev === live.rev) { keep.set('page-draft', null); $('em', b).hidden = true; start({ tab: after.tab, quiet: 1 }); toast('Published. It\'s live.'); } else if (window.claude?.hot?.data?.draft && okSite(window.claude.hot.data.draft)) { keep.set('page-draft', JSON.stringify({ base: live.rev, at: Date.now(), site: window.claude.hot.data.draft })); start({ tab: window.claude.hot.data.tab, quiet: 1 }); }
     window.claude?.hot?.snapshot?.(() => box && dirty() ? { draft, tab } : {});
   }
-  if (desk) desk.door(site => { live = clone(site); Bio.site = clone(site); const b = document.createElement('button'); b.id = 'edit'; b.innerHTML = `${icon('wrench')}Edit page<em hidden></em>`; b.onclick = () => start(); $('#stage').append(b); start(); addEventListener('beforeunload', e => { if (working) e.preventDefault(); }); }); else owner();
+  if (desk) desk.door((site, how) => { // the door is open
+    live = clone(site); Bio.site = clone(site); const b = document.createElement('button'); b.id = 'edit'; b.innerHTML = `${icon('wrench')}Edit page<em hidden></em>`; b.onclick = () => start(); $('#stage').append(b); start(); addEventListener('beforeunload', e => { if (working) e.preventDefault(); });
+    const d = draft.profile.discord; if (how === 'discord' && d?.live !== 'bot' && !keep.get('plugged')) { keep.set('plugged', 1); snap(); plug(); if (!d?.name && desk.owner) draft.profile.discord.name = desk.owner.user; touch('profile.discord'); save(); tab = 'profile'; paint(true); toast('Your Discord is connected. Press Publish to show your status on the page.', 6000); } // first login: switch the live card on, he decides when it goes out
+    else if (how === 'key' && desk.help && !desk.help.ready) A.connect();
+  }); else owner();
 })();
 </script>
 </body>

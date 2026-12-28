@@ -2,7 +2,7 @@
 <html lang="en" data-mode="own" data-desk>
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-hq6SW/yZx2NyRFzRPH4VLb9kvTnD8lUdmha07fIrNXk=' 'sha256-2hpsGeBB5zNCyVOt9vzyH0zX12MLrFI3zhV5MCy3+Yc='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://i.scdn.co; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://api.lanyard.rest https://abacus.jasoncameron.dev https://0sn-door.adondada.workers.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'sha256-ruZAu48qM1QDFmy2/c5h5vVu3yy/HpzENR/gXFG4x58=' 'sha256-R8MSVknrgCbsqd4ywhA+DN474ZuEkQ9NpxgddYI78Eo=' 'sha256-WLdVWlX2DygfhFNnxXUKuuUkvECbPzEKfmRWr8+fILo='; style-src 'unsafe-inline' https://fonts.googleapis.com https://cdnjs.cloudflare.com; font-src https://fonts.gstatic.com https://cdnjs.cloudflare.com; img-src 'self' data: blob: https://cdn.discordapp.com https://media.discordapp.net https://i.scdn.co; media-src 'self' data: blob:; connect-src 'self' data: blob: https://api.github.com https://api.lanyard.rest https://abacus.jasoncameron.dev https://0sn-door.adondada.workers.dev; frame-src https://www.youtube-nocookie.com https://open.spotify.com https://w.soundcloud.com https://player.twitch.tv">
 <script id="hop">if(location.protocol==='http:'&&location.hostname==="0sn.us")location.replace('https:'+location.href.slice(5))</script>
 <title>Control panel</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -353,8 +353,8 @@ input[type=range].sl{-webkit-appearance:none;appearance:none;display:block;width
 #gate .lampshade{position:relative;width:76px;height:20px;margin-bottom:34px;border-radius:40px 40px 5px 5px;background:var(--slab);box-shadow:inset 0 2px 0 var(--edge)}
 .lampshade::before{content:"";position:absolute;left:8px;right:8px;top:100%;height:6px;border-radius:0 0 9px 9px;background:var(--lamp)}
 .lampshade::after{content:"";position:absolute;left:50%;top:calc(100% + 5px);width:min(430px,92vw);height:330px;transform:translateX(-50%);background:linear-gradient(color-mix(in srgb,var(--lamp) 34%,transparent),transparent 92%);clip-path:polygon(43% 0,57% 0,100% 100%,0 100%)}
-#gate .street{position:relative;display:flex;align-items:center;gap:13px;max-width:min(440px,84vw);margin-bottom:24px;padding:7px 9px 7px 16px;border-radius:7px;background:var(--aw0);color:#fff;box-shadow:inset 0 0 0 3px var(--aw0),inset 0 0 0 4.5px #ffffffc9,0 8px 18px rgba(0,0,0,.36);font:900 34px/1.1 'Sofia Sans Extra Condensed',sans-serif;letter-spacing:.02em}
-.street small{font-size:20px;opacity:.9}.street b{font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.street em{padding:2px 10px;border-radius:4px;background:#fff;color:var(--aw0);font-style:normal}
+#gate .street{position:relative;display:flex;align-items:center;gap:13px;max-width:min(440px,84vw);margin-bottom:24px;padding:7px 9px 7px 16px;border-radius:7px;background:var(--aw0);color:#fff;box-shadow:inset 0 0 0 3px var(--aw0),inset 0 0 0 4.5px #ffffffc9,0 8px 18px rgba(0,0,0,.36);font:900 min(34px,8.8vw)/1.1 'Sofia Sans Extra Condensed',sans-serif;letter-spacing:.02em}
+.street small{flex:none;max-width:42%;font-size:.59em;opacity:.9;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.street b{font-weight:900;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.street>:last-child:not(em){margin-right:7px}.street em{flex:none;padding:2px 10px;border-radius:4px;background:#fff;color:var(--aw0);font-style:normal}
 @media(max-height:660px){#gate .lampshade{margin-bottom:22px}#gate .street{margin-bottom:16px}}
 @media(max-height:500px){#gate :is(.lampshade,.street){display:none}}
 #gate .plate{position:relative;width:min(306px,78vw);padding:26px 24px 22px;border-radius:20px;color:#2a1416;background:linear-gradient(158deg,#f2ece8 0%,#cfc3bd 34%,#e8dfda 52%,#b9aba5 100%);box-shadow:inset 0 1px 0 #fff,inset 0 0 0 1px #8d7f7a55,inset 0 -3px 0 #8d7f7a88,0 26px 50px rgba(0,0,0,.5),0 3px 0 #776a66}
@@ -363,9 +363,9 @@ input[type=range].sl{-webkit-appearance:none;appearance:none;display:block;width
 .plate .grille{display:block;height:58px;margin:0 46px 18px 0;background:radial-gradient(circle,#4a3c3a 2.3px,transparent 2.8px) 0 0/11.6px 11.6px}
 .plate .lens{position:absolute;right:25px;top:30px;width:40px;height:40px;border-radius:50%;background:radial-gradient(circle at 36% 30%,#8c9ab0 0 7%,transparent 14%),radial-gradient(circle,#10131a 42%,#2d2524 45% 62%,#766a66 65%);box-shadow:0 1px 0 #fff}
 .plate .row{display:flex;align-items:center;gap:13px;margin-bottom:11px}
-.plate .lab{flex:1;display:grid;align-items:center;height:42px;padding:0 13px;border-radius:5px;background:#fbf3e4;box-shadow:inset 0 1px 3px #0006,0 1px 0 #fff;font:400 22px/1.1 Mynerve,'Comic Sans MS',cursive;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.plate .lab{flex:1;display:grid;align-items:center;height:42px;padding:0 13px;border-radius:5px;background:#fbf3e4;box-shadow:inset 0 1px 3px #0006,0 1px 0 #fff;font:400 min(22px,5.9vw)/1.1 Mynerve,'Comic Sans MS',cursive;text-align:left;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .plate .bell{flex:none;width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 38% 30%,#fff,#c2b5af 48%,#968883);box-shadow:0 0 0 3px #7c6f6b,inset 0 -2px 3px #0004}
-.plate .row.me .lab{height:56px;font-size:31px}
+.plate .row.me .lab{height:56px;font-size:min(31px,8vw)}
 .plate .row.me .bell{position:relative;width:56px;height:56px;box-shadow:0 0 0 3px #7c6f6b,0 0 0 7px var(--acc),inset 0 -2px 4px #0005}
 .plate .row.me .bell::after{content:"";position:absolute;inset:-7px;border-radius:50%;box-shadow:0 0 0 0 var(--acc);animation:ring 2s ease-out infinite}
 @keyframes ring{to{box-shadow:0 0 0 18px transparent}}
@@ -543,7 +543,7 @@ position:fixed;z-index:40;inset:0 0 0 auto;width:min(440px,100%);display:grid;gr
 .editing #stage [data-edit]{outline:2px dashed transparent;outline-offset:4px;border-radius:12px;cursor:pointer}
 .editing #stage [data-edit]:hover{outline-color:var(--acc)}
 .editing #stage [data-edit].now{outline:2.5px solid var(--acc)}
-.editing #gate{display:none}
+.editing #gate{bottom:var(--sheet);cursor:default}.editing:not(.gated) #gate{display:none}
 #panel .note ol{display:grid;gap:7px;margin:9px 0 0;padding-left:21px;line-height:1.4}
 #panel a:not(.big,.mid){color:var(--ac);font-weight:600}
 .note.ok>.i{display:inline-block;width:1.1em;height:1.1em;margin-right:7px;color:var(--ok);vertical-align:-.16em}
@@ -804,14 +804,14 @@ const Scene = (() => {
     c.globalAlpha = .9; for (let i = 0; i < Math.floor((sw - 80) / 15); i++) { const cl = [k.aw[0], k.mid, k.near, k.lit[1]][i % 4]; box(c, cl, sx + 14 + i * 15, g - 48, 10, 18); box(c, [k.near, k.aw[0], k.lit[1], k.mid][i % 4], sx + 14 + i * 15, g - 78, 10, 16); } c.globalAlpha = 1;
     box(c, k.near, sx + 8, g - 60, sw - 70, 3); box(c, k.near, sx + 8, g - 30, sw - 70, 3); box(c, k.near, sx + sw - 31, g - 92, 2, 92);
     awning(c, k, sx - 6, g - 116, sw + 12, 26, 13);
-    pill(c, k.aw[0], sx + 4, g - 150, sw - 8, 28, 4); c.fillStyle = k.aw[1]; c.font = '800 19px Commissioner, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillText('ΨΙΛΙΚΑ', sx + sw / 2, g - 135.5);
+    pill(c, k.aw[0], sx + 4, g - 150, sw - 8, 28, 4); c.fillStyle = k.aw[1]; c.font = '800 19px Commissioner, sans-serif'; c.textAlign = 'center'; c.textBaseline = 'middle'; const [shop, kiosk] = p.signs || ['MINI MARKET', '24 HOURS']; c.fillText(shop, sx + sw / 2, g - 135.5, sw - 26);
     glow(c, warm, sx + sw / 2, g, sw * .7, 26, .35);
     // kiosk, right
     const kx = W - gut * .74 + 8, kw = Math.min(170, gut * .5);
     box(c, k.mid, kx, g - 96, kw, 96); box(c, warm, kx + 10, g - 84, kw - 20, 42); for (let i = 0; i < kw / 14 - 1; i++) { box(c, [k.aw[0], k.aw[1], k.lit[1], k.edge][i % 4], kx + 5 + i * 13.5, g - 36, 11, 15); box(c, [k.lit[1], k.edge, k.aw[0], k.aw[1]][i % 4], kx + 5 + i * 13.5, g - 18, 11, 15); }
     disc(c, k.near, kx + kw * .56, g - 62, 8); c.fillStyle = k.near; c.beginPath(); c.ellipse(kx + kw * .56, g - 42, 15, 14, 0, Math.PI, 0); c.fill();
     poly(c, k.aw[0], kx - 24, g - 90, kx - 6, g - 114, kx + kw + 6, g - 114, kx + kw + 24, g - 90); box(c, k.aw[1], kx - 24, g - 91, kw + 48, 5); pill(c, k.aw[1], kx + 14, g - 138, kw - 28, 22, 4);
-    c.fillStyle = k.dark ? k.near : k.ink; c.font = '800 14px Commissioner, sans-serif'; c.fillText('24 ΩΡΕΣ', kx + kw / 2, g - 126.5); glow(c, warm, kx + kw / 2, g, kw, 24, .35);
+    c.fillStyle = k.dark ? k.near : k.ink; c.font = '800 14px Commissioner, sans-serif'; c.fillText(kiosk, kx + kw / 2, g - 126.5, Math.max(40, kw - 36)); glow(c, warm, kx + kw / 2, g, kw, 24, .35);
     // lamp posts
     for (const lx of [gut * .84, W - gut * .12]) { line(c, k.near, 5, lx, g, lx, g - 236); line(c, k.near, 4, lx, g - 236, lx + 30, g - 246); pill(c, k.near, lx + 20, g - 251, 32, 8); pill(c, warm, lx + 24, g - 244, 24, 4);
       const q = c.createLinearGradient(0, g - 240, 0, g); q.addColorStop(0, warm + (k.dark ? '5a' : '33')); q.addColorStop(1, warm + '00'); poly(c, q, lx + 26, g - 240, lx + 46, g - 240, lx + 92, g, lx - 20, g); }
@@ -899,6 +899,16 @@ const FONTS = { // k: size factor so every face fills the same space. All of the
   'Sofia Sans Extra Condensed': { w: 900, k: 1, s: '-.015em' }, 'Commissioner': { w: 800, k: .72, s: '-.03em' }, 'Geologica': { w: 800, k: .68, s: '-.04em' }, 'Syne': { w: 800, k: .66, s: '-.03em' },
   'Tektur': { w: 800, k: .72, s: '-.01em' }, 'Handjet': { w: 700, k: 1, s: '0' }, 'Press Start 2P': { w: 400, k: .43, s: '-.06em' }, 'JetBrains Mono': { w: 800, k: .66, s: '-.05em' },
   'Noto Serif Display': { w: 700, k: .78, s: '-.02em' }, 'GFS Didot': { w: 400, k: .8, s: '-.02em' }, 'Literata': { w: 700, k: .72, s: '-.03em' }, 'Mynerve': { w: 400, k: .84, s: '0' }, 'Comfortaa': { w: 700, k: .68, s: '-.03em' }, 'Inter Tight': { w: 800, k: .76, s: '-.035em' }, 'Manrope': { w: 800, k: .72, s: '-.04em' }
+};
+const SIGNS = { // the words around the front door: before and after the street name, two neighbours, the invitation, the corner shop, the kiosk
+  en: ['English', '', 'STREET', 'rooftop', 'the cat', 'Press to come in', 'MINI MARKET', '24 HOURS'], el: ['Ελληνικά', 'ΟΔΟΣ', '', 'ταράτσα', 'η γάτα', 'Πάτα για να μπεις', 'ΨΙΛΙΚΑ', '24 ΩΡΕΣ'],
+  es: ['Español', 'CALLE', '', 'azotea', 'el gato', 'Pulsa para entrar', 'TIENDA', '24 HORAS'], fr: ['Français', 'RUE', '', 'le toit', 'le chat', 'Appuie pour entrer', 'ÉPICERIE', '24H/24'],
+  de: ['Deutsch', '', 'STRASSE', 'Dachterrasse', 'die Katze', 'Klingeln und reinkommen', 'SPÄTI', '24 STUNDEN'], it: ['Italiano', 'VIA', '', 'terrazza', 'il gatto', 'Premi per entrare', 'ALIMENTARI', '24 ORE'],
+  pt: ['Português', 'RUA', '', 'terraço', 'o gato', 'Toque para entrar', 'MERCEARIA', '24 HORAS'], nl: ['Nederlands', '', 'STRAAT', 'dakterras', 'de kat', 'Druk om binnen te komen', 'AVONDWINKEL', '24 UUR'],
+  sv: ['Svenska', '', 'GATAN', 'takterrassen', 'katten', 'Tryck för att komma in', 'LIVS', 'DYGNET RUNT'], pl: ['Polski', 'ULICA', '', 'taras', 'kot', 'Naciśnij, aby wejść', 'SKLEP', '24 GODZINY'],
+  ro: ['Română', 'STRADA', '', 'terasa', 'pisica', 'Apasă ca să intri', 'MAGAZIN', 'NON-STOP'], sq: ['Shqip', 'RRUGA', '', 'tarraca', 'macja', 'Shtyp për të hyrë', 'DYQAN', '24 ORË'],
+  tr: ['Türkçe', '', 'SOKAK', 'teras', 'kedi', 'Girmek için bas', 'BAKKAL', '24 SAAT'], ru: ['Русский', 'УЛИЦА', '', 'крыша', 'кот', 'Нажми, чтобы войти', 'ПРОДУКТЫ', '24 ЧАСА'],
+  ja: ['日本語', '', '通り', '屋上', 'ねこ', '押して入ってね', 'コンビニ', '24時間']
 };
 const NET = { // name, icon, address, colour
   tiktok: ['TikTok', 'tiktok', /(^|\.)tiktok\.com/, '#fe2c55'], instagram: ['Instagram', 'instagram', /(^|\.)instagram\.com/, '#e4405f'], x: ['X', 'x-twitter', /(^|\.)(x|twitter)\.com/, ''], discord: ['Discord', 'discord', /(^|\.)discord(app)?\.(com|gg)/, '#6f7bff'],
@@ -1102,10 +1112,14 @@ const Bio = (() => {
   body.addEventListener('click', ev => { if (editing && ev.target.closest('#stage')) return; const e = ev.target.closest('[data-act]'); if (e && act[e.dataset.act]) act[e.dataset.act](e); });
 
   /* ---- drawing ---- */
+  function words() { // what the front door says: his own words where he wrote any, else the language he picked
+    const f = site.fx || {}, lang = SIGNS[f.lang] ? f.lang : 'en', [, pre, post, two, three, say, shop, kiosk] = SIGNS[lang], n = site.profile.name || 'me', t = (v, d) => String(v ?? d).trim();
+    return { lang, pre: t(f.pre, pre), road: t(f.road, '') || n, post: t(f.post, post), no: t(f.no, '30'), bell: t(f.bell, '') || n, bell2: t(f.bell2, two), bell3: t(f.bell3, three), say: t(f.say, '') || say, shop, kiosk };
+  }
   const parts = { look, top, who, blocks, end, fit, player: () => Player.draw(), fx: () => Fx.set() };
   function draw(...p) { if (!p.length) p = ['look', 'top', 'who', 'blocks', 'end', 'player', 'fx']; for (const q of p) { if (q.startsWith('block:')) block(q.slice(6)); else parts[q]?.(); } }
 
-  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way,
+  return { $, $$, esc, clamp, keep, icon, link, nice, netOf, netIcon, src, local, isVid, pic, fonts, fontURL, skin, lum, words, draw, toast, copy, embed, flip, openBox, OWN, DESK, calm, live, VIEW, MOOD, way,
     get site() { return site; }, set site(v) { site = v; }, get editing() { return editing; }, set editing(v) { editing = v; } };
 })();
 
@@ -1121,10 +1135,10 @@ const World = (() => {
   function size(c, w, h, z) { c.width = Math.round(w * z); c.height = Math.round(h * z); c.style.width = w + 'px'; c.style.height = h + 'px'; const x = c.getContext('2d'); x.scale(z, z); return x; }
   function make() {
     const box = $('#scene'), W = box.clientWidth, v = box.clientHeight, L = Bio.site.look; if (box.hidden || !W || !v) return;
-    const shape = L.shape || 'building', roof = $('#roof').getBoundingClientRect(), y0 = roof.top + scrollY, now = [W, v, L.skin, L.width, shape, Math.round(roof.height / 24)].join(); if (now === key) return; key = now;
+    const shape = L.shape || 'building', roof = $('#roof').getBoundingClientRect(), y0 = roof.top + scrollY, w = Bio.words(), now = [w.lang, W, v, L.skin, L.width, shape, Math.round(roof.height / 24)].join(); if (now === key) return; key = now;
     k = SKINS[L.skin] || SKINS.cherry; V = v; H = Math.round(v * 1.9); const b = shape === 'building', dpr = Math.min(devicePixelRatio || 1, 2), z = Math.min(dpr, Math.sqrt(6e6 / (W * H)));
     const orb = b && roof.height ? { x: W / 2, y: y0 + roof.height * .47, r: Bio.clamp(roof.height * .7, 150, 292) } : { x: W * (W > 1000 ? .8 : .5), y: V * .26, r: Bio.clamp(W * .16, 110, 220) };
-    p = Scene.plan(W, V, H, (L.width ?? 720) + (W > 860 && b ? 92 : 0), 7);
+    p = Scene.plan(W, V, H, (L.width ?? 720) + (W > 860 && b ? 92 : 0), 7); p.signs = [w.shop, w.kiosk];
     const s = size($('.sky'), W, V * 1.22, z); Scene.sky(s, k, W, V, V * 1.22, orb);
     Scene.clouds(size($('.drift'), W, V * .8, z), k, W, orb); Scene.town(size($('.town'), W, H, z), k, p);
     wc = size($('.wins'), W, H, z); for (const w of p.wins) { w.v = w.base; Scene.drawWin(wc, k, w, w.v); }
@@ -1254,9 +1268,9 @@ const Fx = (() => { // weather, in front of everything, never in the way of a cl
 const Gate = (() => {
   const { $, esc, calm } = Bio, g = $('#gate'), B = document.body; let open = false;
   function build() {
-    const f = Bio.site.fx || {}, n = Bio.site.profile.name || 'me', kind = f.gate || 'bell'; if (kind === 'off') return enter(true);
-    g.className = kind === 'bell' ? ($('#scene').hidden ? 'over' : '') : 'simple'; g.setAttribute('aria-label', `${f.say || 'Come in'}. Opens the page of ${n}`);
-    g.innerHTML = kind === 'bell' ? `<span class="wall"></span><span class="lampshade"></span><span class="street"><small>ΟΔΟΣ</small><b>${esc(n.toLocaleUpperCase('el'))}</b><em>30</em></span><span class="plate">${'<i class="scr"></i>'.repeat(4)}<span class="grille"></span><span class="lens"></span><span class="row me"><span class="lab">${esc(n)}</span><span class="bell"></span></span><span class="row"><span class="lab">ταράτσα</span><span class="bell"></span></span><span class="row"><span class="lab">η γάτα</span><span class="bell"></span></span><span class="say">${esc(f.say || 'Press to come in')}</span></span>` : `<span class="plain">${esc(f.say || 'Press to come in')}</span>`;
+    const w = Bio.words(), kind = Bio.site.fx?.gate || 'bell', up = s => esc(s.toLocaleUpperCase(w.lang)), row = (t, c = '') => t ? `<span class="row${c}"><span class="lab">${esc(t)}</span><span class="bell"></span></span>` : ''; if (kind === 'off') return enter(true);
+    g.className = kind === 'bell' ? ($('#scene').hidden ? 'over' : '') : 'simple'; g.lang = w.lang; g.setAttribute('aria-label', `${w.say}: ${Bio.site.profile.name || 'me'}`);
+    g.innerHTML = kind === 'bell' ? `<span class="wall"></span><span class="lampshade"></span><span class="street">${w.pre ? `<small>${up(w.pre)}</small>` : ''}<b>${up(w.road)}</b>${w.post ? `<small>${up(w.post)}</small>` : ''}${w.no ? `<em>${esc(w.no)}</em>` : ''}</span><span class="plate">${'<i class="scr"></i>'.repeat(4)}<span class="grille"></span><span class="lens"></span>${row(w.bell, ' me')}${row(w.bell2)}${row(w.bell3)}<span class="say">${esc(w.say)}</span></span>` : `<span class="plain">${esc(w.say)}</span>`;
     g.hidden = false;
   }
   function enter(quiet) {
@@ -1493,21 +1507,32 @@ const Desk = (() => {
     const [a, b, c] = p.split('.'), d = Bio.draw;
     if (a === 'profile') ['name', 'fx', 'avatar', 'beat'].includes(b) ? d('top') : b === 'shape' ? d('look', 'top') : d('who');
     else if (a === 'socials') d('who'); else if (a === 'blocks') c && draft.blocks.some(q => q.id === b) ? d('block:' + b) : d('blocks');
-    else if (a === 'music') { d('player'); if (draft.blocks.some(q => q.type === 'listen')) d('blocks'); } else if (a === 'look') { d('look'); if (b === 'socColor') d('who'); if (b === 'bg') World.redo(); } else if (a === 'fx') d('fx'); else if (a === 'foot') d('end');
+    else if (a === 'music') { d('player'); if (draft.blocks.some(q => q.type === 'listen')) d('blocks'); } else if (a === 'look') { d('look'); if (b === 'socColor') d('who'); if (b === 'bg') World.redo(); } else if (a === 'fx') { d('fx'); if (DOORS.test(p)) peek(true); if (b === 'lang') World.redo(); } else if (a === 'foot') d('end');
     if (open) spot();
+  }
+  /* ---- the front door, while he's changing it ---- */
+  const DOORS = /^fx\.(gate|lang|pre|road|post|no|bell\d?|say)$/; let there = false;
+  function peek(on) { // shows the real door in the preview, scaled to what the panel leaves free
+    const g = $('#gate'); if (!on || tab !== 'fx' || draft.fx.gate === 'off') { if (there) { there = false; g.hidden = true; B.classList.remove('gated'); World.scroll(); } return; }
+    there = true; Gate.build(); B.classList.add('gated'); World.set(1e4); const l = $$('.lampshade,.street,.plate,.plain', g), z = (g.clientHeight - 20) / l.reduce((s, e) => s + e.offsetHeight + parseFloat(getComputedStyle(e).marginBottom), 0); if (z < 1) l.forEach(e => { e.style.zoom = Math.max(.3, z); });
+  }
+  function tongue(v) { // another language: our words change with it, the ones he wrote himself stay
+    const f = draft.fx, was = Bio.words(), all = Object.values(SIGNS); snap();
+    for (const g of [[['pre', 1], ['post', 2]], [['bell2', 3]], [['bell3', 4]], [['say', 5]]]) { const ours = all.some(s => g.every(([k, i]) => s[i] === was[k])); for (const [k] of g) if (ours) delete f[k]; else f[k] = was[k]; }
+    f.lang = v; touch('fx.lang'); save(); paint();
   }
   function set(p, v, redraw) { snap(p); put(p, v); touch(p); save(); if (redraw) paint(); }
 
   /* ---- form pieces ---- */
   const fid = p => 'f-' + p.replace(/\W/g, '-'), J = v => esc(JSON.stringify(v)), adders = {};
   const F = {
-    text: (p, l, o = {}) => `<div class="fd"><label for="${fid(p)}">${l}</label><input id="${fid(p)}" type="text" data-p="${p}" value="${esc(get(p))}" placeholder="${esc(o.ph)}">${o.hint ? `<small>${o.hint}</small>` : ''}</div>`,
+    text: (p, l, o = {}) => `<div class="fd"><label for="${fid(p)}">${l}</label><input id="${fid(p)}" type="text" data-p="${p}" value="${esc(get(p) ?? o.def)}" placeholder="${esc(o.ph)}">${o.hint ? `<small>${o.hint}</small>` : ''}</div>`,
     url: (p, l, o = {}) => `<div class="fd${get(p) && !link(get(p)) ? ' off' : ''}"><label for="${fid(p)}">${l}</label><input id="${fid(p)}" type="text" inputmode="url" autocapitalize="off" autocomplete="off" spellcheck="false" data-p="${p}" data-k="url" value="${esc(get(p))}" placeholder="${esc(o.ph || 'example.com')}"><small class="warn">That isn't a full address yet, so the button won't open anything.</small></div>`,
     area: (p, l, o = {}) => `<div class="fd"><label for="${fid(p)}">${l}</label><textarea id="${fid(p)}" data-p="${p}" placeholder="${esc(o.ph)}">${esc(get(p))}</textarea></div>`,
     flag: (p, l, h, inv) => `<label class="sw"><span>${l}${h ? `<small>${h}</small>` : ''}</span><input id="${fid(p)}" type="checkbox" role="switch" data-p="${p}" data-k="flag" ${(inv ? get(p) !== false : get(p)) ? 'checked' : ''}><i></i></label>`,
     seg: (p, l, opts, d = '') => { const now = get(p) ?? d; return `<div class="fd"><span class="lb">${l}</span><div class="seg" role="radiogroup" aria-label="${esc(l)}">${opts.map(([v, t]) => `<button role="radio" aria-checked="${v === now}" data-a="set" data-p="${p}" data-v="${J(v)}">${t}</button>`).join('')}</div></div>`; },
     range: (p, l, a, b, u = '', d = a) => { const v = get(p) ?? d; return `<div class="fd"><label for="${fid(p)}">${l}<output>${v}${u}</output></label><input id="${fid(p)}" type="range" min="${a}" max="${b}" value="${v}" data-p="${p}" data-k="num" data-u="${u}" style="--p:${(v - a) / (b - a) * 100}%"></div>`; },
-    pick: (p, l, opts, d = '') => `<div class="fd"><label for="${fid(p)}">${l}</label><select id="${fid(p)}" data-p="${p}" data-k="pick">${opts.map(([v, t]) => `<option value="${esc(v)}" ${v === (get(p) ?? d) ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select></div>`,
+    pick: (p, l, opts, d = '', h = '') => `<div class="fd"><label for="${fid(p)}">${l}</label><select id="${fid(p)}" data-p="${p}" data-k="pick">${opts.map(([v, t]) => `<option value="${esc(v)}" ${v === (get(p) ?? d) ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>${h ? `<small>${h}</small>` : ''}</div>`,
     color: (p, l, now) => `<div class="cl"><label for="${fid(p)}">${l}</label>${get(p) ? `<button class="mid" data-a="set" data-p="${p}" data-v="${J('')}">Reset</button>` : ''}<input id="${fid(p)}" type="color" data-p="${p}" data-k="color" value="${esc(get(p) || now)}"></div>`,
     when: (p, l) => { const v = get(p), d = v ? new Date(v - new Date(v).getTimezoneOffset() * 6e4).toISOString().slice(0, 16) : ''; return `<div class="fd"><label for="${fid(p)}">${l}</label><input id="${fid(p)}" type="datetime-local" data-p="${p}" data-k="when" value="${d}"></div>`; },
     media: (p, l, kind = 'image', h = '') => { const m = get(p), name = m ? label(m) : ''; return `<div class="md" data-drop="${p}" data-kind="${kind}"><span class="th">${m && kind !== 'audio' ? pic(m) : icon(kind === 'audio' ? 'music' : kind === 'video' ? 'film' : 'image')}</span><div><b>${l}${name ? `<span style="font-weight:400;color:var(--mt)">: ${esc(name)}</span>` : ''}</b><div class="rw"><button class="mid go" data-a="up" data-p="${p}" data-kind="${kind}">${icon('load')}${m ? 'Replace' : 'Upload'}</button>${kind !== 'audio' && shelf(kind).length ? `<button class="mid" data-a="lib" data-p="${p}" data-kind="${kind}">My files</button>` : ''}${m ? `<button class="mid" data-a="set" data-p="${p}" data-v="null" aria-label="Remove ${esc(l.toLowerCase())}">Remove</button>` : ''}</div>${h ? `<small>${h}</small>` : ''}</div></div>`; },
@@ -1563,10 +1588,10 @@ const Desk = (() => {
       <h3>Title font</h3><div class="faces" role="radiogroup" aria-label="Title font">${Object.keys(FONTS).map(n => `<button role="radio" aria-checked="${L.fontD === n}" data-a="set" data-p="look.fontD" data-v="${J(n)}"><span style="font:${FONTS[n].w} ${Math.round(30 * FONTS[n].k)}px '${n}',sans-serif">${esc((draft.profile.name || 'Your name').slice(0, 14))}</span><small>${n}</small></button>`).join('')}</div>${F.pick('look.fontB', 'Text font', ['Commissioner', 'Manrope', 'Inter Tight', 'Geologica', 'Comfortaa', 'Literata', 'JetBrains Mono'].map(n => [n, n]))}
       <h3>Colours</h3>${F.color('look.acc', 'Accent', k.acc)}${F.color('look.ink', 'Text', k.ink)}${F.color('look.card', 'Widgets', k.card)}${F.color('look.house', 'Wall', k.house)}
       <h3>Widgets</h3>${F.seg('look.card_style', 'Style', [['solid', 'Solid'], ['glass', 'Glass'], ['outline', 'Outline']], 'solid')}${F.range('look.radius', 'Round corners', 0, 34, ' px', 20)}${F.range('look.width', 'Page width', 480, 900, ' px', 720)}${F.seg('look.links', 'Links line up', [['left', 'Left'], ['center', 'Centre']], 'left')}`; },
-    fx: () => `<h3>Entry screen</h3>${F.seg('fx.gate', 'Type', [['bell', 'Doorbell'], ['simple', 'Text only'], ['off', 'None']], 'bell')}${draft.fx.gate !== 'off' ? T('fx.say', 'Text', { ph: 'Press to come in' }) + F.flag('fx.buzz', 'Door buzzer sound', '', 1) + `<button class="mid" data-a="door" style="margin-bottom:14px">${icon('play')}Try it</button>` : '<div class="note">Without an entry screen the music waits until someone presses play. Browsers insist.</div>'}
+    fx: () => { const w = Bio.words(), kind = draft.fx.gate || 'bell', me = draft.profile.name; return `<h3>Entry screen</h3>${F.seg('fx.gate', 'Type', [['bell', 'Doorbell'], ['simple', 'Text only'], ['off', 'None']], 'bell')}${kind !== 'off' || (draft.look.bg?.mode || 'scene') === 'scene' ? F.pick('fx.lang', kind === 'off' ? 'Language of the shop signs' : 'Language', Object.entries(SIGNS).map(([k, s]) => [k, s[0]]), 'en', kind === 'off' ? '' : 'Changes the words below. Anything you wrote yourself stays.') : ''}${kind === 'bell' ? `<div class="two">${T('fx.pre', 'Before the street name', { def: w.pre }) + T('fx.road', 'Street name', { ph: me }) + T('fx.post', 'After the street name', { def: w.post }) + T('fx.no', 'Number', { def: w.no })}</div>${T('fx.bell', 'Top bell', { ph: me })}<div class="two">${T('fx.bell2', 'Second bell', { def: w.bell2 }) + T('fx.bell3', 'Third bell', { def: w.bell3 })}</div><small style="display:block;margin:-6px 0 14px">Empty a box and it comes off the door.</small>` : ''}${kind !== 'off' ? T('fx.say', 'Text', { def: w.say, ph: SIGNS[w.lang][5] }) + F.flag('fx.buzz', 'Door buzzer sound', '', 1) + `<button class="mid" data-a="door" style="margin-bottom:14px">${icon('play')}Try it</button>` : '<div class="note">Without an entry screen the music waits until someone presses play. Browsers insist.</div>'}
       <h3>Weather</h3>${F.seg('fx.weather', 'Falling over the page', [['none', 'None'], ['snow', 'Snow'], ['rain', 'Rain'], ['petals', 'Petals'], ['embers', 'Embers'], ['stars', 'Sparkles']], 'none')}${(draft.fx.weather || 'none') !== 'none' ? F.range('fx.amount', 'How much', 5, 100, '', 40) : ''}
       <h3>Motion</h3>${F.flag('fx.react', 'Move with the music', 'Windows, ring and sign follow the beat.', 1)}${F.flag('fx.tilt', 'Widgets tilt under the mouse', '', 1)}${F.media('fx.cursor', 'Mouse cursor', 'cursor', 'PNG with a clear background works best')}
-      <h3>${desk ? 'Extras' : 'Own domain only'}</h3>${F.flag('fx.title', 'Type the name in the browser tab', '', 1)}${F.flag('profile.views', 'Show a view counter', 'Uses Abacus, a free public counter.')}`,
+      <h3>${desk ? 'Extras' : 'Own domain only'}</h3>${F.flag('fx.title', 'Type the name in the browser tab', '', 1)}${F.flag('profile.views', 'Show a view counter', 'Uses Abacus, a free public counter.')}`; },
     go: () => desk ? `${clash ? CLASH[clash] : ''}<h3>Publish</h3><small>Visitors only see a change after you press Publish, and it goes live about a minute later. Your draft saves itself in this browser.</small><div class="stack"><button class="big go" data-a="publish" ${dirty() ? '' : 'disabled'}>${icon('send')}${dirty() ? 'Publish changes' : coming ? 'Going live…' : 'Everything is live'}</button><a class="big" href="${esc(desk.HOME.at)}/?v=${live.rev}" target="_blank" rel="noopener">${icon('eye')}View your page</a>${dirty() ? `<button class="big bad" data-a="toss" data-sure="Press again to throw it away">${icon('undo')}Throw away the draft</button>` : ''}</div>
       <h3>Backup</h3><div class="two"><button class="mid" data-a="backup">${icon('save')}Save a copy</button><button class="mid" data-a="restore">${icon('load')}Load a copy</button></div>
       <h3>Storage</h3><div id="use"></div>
@@ -1606,9 +1631,9 @@ const Desk = (() => {
       ${F.seg(p + '.half', 'Width', [[false, 'Full'], [true, 'Half']], false)}<details class="op"><summary>More options${icon('down')}</summary>${F.flag(p + '.hide', 'Hide from visitors')}${F.seg(p + '.pull', 'Catch the eye', [['none', 'Off'], ['pulse', 'Pulse'], ['sweep', 'Shine'], ['wiggle', 'Wiggle']], 'none')}${F.color(p + '.acc', 'Own accent colour', Bio.skin().acc)}${F.when(p + '.from', 'Show from')}${F.when(p + '.until', 'Show until')}</details>`;
   }
   function paint(top) {
-    if (!box) return; const y = top ? 0 : pb.scrollTop, ops = $$('details', pb).map(d => d.open);
+    if (!box) return; const y = top ? 0 : pb.scrollTop, at = !top && pb.contains(document.activeElement) && document.activeElement.id, ops = $$('details', pb).map(d => d.open);
     $$('.tabs button', box).forEach(b => { const on = b.dataset.t === tab; b.setAttribute('aria-selected', on); b.tabIndex = on ? 0 : -1; }); B.classList.toggle('on-music', tab === 'music');
-    pb.innerHTML = tab === 'door' ? DOOR() : PAGES[tab](); if (!top) $$('details', pb).forEach((d, i) => { if (ops[i]) d.open = true; }); pb.scrollTop = y; if (tab === 'look') Bio.fonts(...Object.keys(FONTS)); if (tab === 'go') usage(); head(); spot();
+    pb.innerHTML = tab === 'door' ? DOOR() : PAGES[tab](); if (!top) $$('details', pb).forEach((d, i) => { if (ops[i]) d.open = true; }); pb.scrollTop = y; if (tab === 'look') Bio.fonts(...Object.keys(FONTS)); if (tab === 'go') usage(); if (there) peek(true); if (at) document.getElementById(at)?.focus({ preventScroll: true }); head(); spot();
   }
   function head() { if (!box) return; const d = dirty(); $('.ph', box).classList.toggle('dirty', d); $('.ph small', box).textContent = working || (d ? 'Changes not published yet' : coming ? 'Saved. Going live in a minute' : 'Everything is live'); $('[data-a=undo]', box).disabled = !past.length; $('[data-a=redo]', box).disabled = !next.length; const b = $('.pf [data-a=publish]', box); b.disabled = !d || !!working; }
   const spot = () => { $$('.now').forEach(e => e.classList.remove('now')); if (open && open !== '+') $(`.cell[data-id="${CSS.escape(open)}"]`)?.classList.add('now'); };
@@ -1751,7 +1776,7 @@ const Desk = (() => {
     const t = e.target, p = t.dataset.p; if (!p) return; const k = t.dataset.k; let v = t.value;
     if (k === 'flag') v = t.checked; else if (k === 'num') { v = +v; t.style.setProperty('--p', (v - t.min) / (t.max - t.min) * 100 + '%'); $('output', t.closest('.fd')).textContent = v + (t.dataset.u || ''); } else if (k === 'when') { v = v ? new Date(v).getTime() : 0; if (Number.isNaN(v)) return; } else if (k === 'url') t.closest('.fd').classList.toggle('off', e.type === 'change' && !!v && !link(v));
     if (e.type === 'input') { if (k === 'pick' || k === 'flag') return; set(p, v); if (k === 'social') { const q = p.replace(/\.v$/, ''), n = Bio.netOf(v); if (n && n !== 'site' && n !== get(q + '.k')) { put(q + '.k', n); touch(q); const l = $('label span', t.closest('.fd')); if (l) l.innerHTML = netIcon(n) + esc(NET[n][0]); } } }
-    else if (k === 'pick' || k === 'flag') set(p, v, true); else if (k === 'color') paint();
+    else if (p === 'fx.lang') tongue(v); else if (k === 'pick' || k === 'flag') set(p, v, true); else if (k === 'color') paint();
   }
   function start(o = {}) {
     if (box) return; let old = null; try { old = JSON.parse(keep.get('page-draft')); } catch { /* none */ } const fresh = old && okSite(old.site); draft = fresh ? old.site : clone(live); draft.rev = live.rev; past = []; next = []; tab = o.tab || tab; open = o.open || '';
@@ -1759,15 +1784,15 @@ const Desk = (() => {
     box = document.createElement('aside'); box.id = 'panel'; box.setAttribute('aria-label', 'Control panel');
     box.innerHTML = `<button class="grab" data-a="size" aria-label="Make the panel taller or shorter"></button><header class="ph"><div><b>Control panel</b><small role="status"></small></div><button class="ib" data-a="undo" aria-label="Undo">${icon('undo')}</button><button class="ib" data-a="redo" aria-label="Redo">${icon('redo')}</button><button class="ib" data-a="close" aria-label="Close the control panel">${icon('x')}</button></header><nav class="tabs" role="tablist" aria-label="Sections">${Object.entries(TABS).map(([k, [n, i]]) => `<button role="tab" data-a="tab" data-t="${k}">${icon(i)}${n}</button>`).join('')}</nav><div class="pb" role="tabpanel" tabindex="-1"></div><footer class="pf"><button class="big go" data-a="publish">${icon('send')}Publish changes</button></footer>`;
     B.append(box); pb = $('.pb', box); box.addEventListener('click', e => { const b = e.target.closest('[data-a]'); if (b && A[b.dataset.a]) A[b.dataset.a](b); }); box.addEventListener('input', input); box.addEventListener('change', input); box.addEventListener('submit', e => { e.preventDefault(); const v = $('#tok', box)?.value.trim(); if (!v) return $('#tok', box)?.focus(); wire('bot', { bot: v }); });
-    box.addEventListener('pointerdown', e => { const g = e.target.closest('.grip'); if (g && e.button === 0) lift(e, g); });
+    box.addEventListener('focusin', e => { const p = e.target.dataset.p; if (p) peek(DOORS.test(p)); }); box.addEventListener('pointerdown', e => { const g = e.target.closest('.grip'); if (g && e.button === 0) lift(e, g); });
     box.addEventListener('keydown', e => { const g = e.target.closest('.grip'), t = e.target.closest('[role=tab]'), r = e.target.closest('[role=radio]'); if (g && /^Arrow(Up|Down)$/.test(e.key)) { e.preventDefault(); const ul = g.closest('ul'), i = [...ul.children].indexOf(g.closest('.it')), n = i + (e.key === 'ArrowUp' ? -1 : 1), p = ul.dataset.list; move(p, i, n); $$(`[data-list="${CSS.escape(p)}"]>.it>.grip`, pb)[clamp(n, 0, get(p).length - 1)]?.focus(); } else if ((t || r) && /^Arrow/.test(e.key)) { const l = [...(t || r).parentElement.children].filter(q => q.matches('button')), n = l[(l.indexOf(t || r) + (/Right|Down/.test(e.key) ? 1 : l.length - 1)) % l.length]; e.preventDefault(); n.focus(); if (t) { n.click(); $('[aria-selected=true]', box).focus(); } } });
     for (const n of ['dragover', 'drop', 'dragleave']) box.addEventListener(n, e => { const m = e.target.closest('.md'); if (n !== 'dragleave' && e.dataTransfer?.types.includes('Files')) e.preventDefault(); if (!m) return; m.classList.toggle('over', n === 'dragover'); if (n === 'drop' && e.dataTransfer.files[0]) one(m.dataset.drop, m.dataset.kind, e.dataTransfer.files[0]); });
     Bio.draw(); World.redo(); paint(true); if (fresh && old.base !== live.rev && !o.quiet) toast('This draft started before your last publish. Check it before you publish again.', 6500); else if (fresh && !o.quiet) toast('Picked up your unpublished draft.');
     if (!o.quiet) pb.focus({ preventScroll: true });
   }
-  function shut(quiet) { if (!box) return; clearTimeout(st); const d = dirty(); keep.set('page-draft', d ? JSON.stringify({ base: live.rev, at: Date.now(), site: draft }) : null); box.remove(); box = pb = null; B.classList.remove('editing', 'tallsheet', 'on-music'); Bio.editing = false; Bio.site = clone(quiet ? draft : live); Bio.draw(); World.redo(); const b = $('#edit'); if (b) { b.hidden = false; $('em', b).hidden = !d; } if (d && !quiet) toast('Draft kept. Visitors still see the published version.', 4200); }
+  function shut(quiet) { if (!box) return; peek(false); clearTimeout(st); const d = dirty(); keep.set('page-draft', d ? JSON.stringify({ base: live.rev, at: Date.now(), site: draft }) : null); box.remove(); box = pb = null; B.classList.remove('editing', 'tallsheet', 'on-music'); Bio.editing = false; Bio.site = clone(quiet ? draft : live); Bio.draw(); World.redo(); const b = $('#edit'); if (b) { b.hidden = false; $('em', b).hidden = !d; } if (d && !quiet) toast('Draft kept. Visitors still see the published version.', 4200); }
 
-  document.addEventListener('click', e => { if (!Bio.editing || !e.target.closest('#stage')) return; e.preventDefault(); e.stopPropagation(); const t = e.target.closest('[data-edit]'); if (!t) return; const [a, id] = t.dataset.edit.split('.'); if (id) show(id); else { tab = a; open = ''; paint(true); } }, true);
+  document.addEventListener('click', e => { if (there && e.target.closest('#gate')) return peek(false); if (!Bio.editing || !e.target.closest('#stage')) return; e.preventDefault(); e.stopPropagation(); const t = e.target.closest('[data-edit]'); if (!t) return; const [a, id] = t.dataset.edit.split('.'); if (id) show(id); else { tab = a; open = ''; paint(true); } }, true);
   document.addEventListener('keydown', e => { if (!box) return; const m = e.metaKey || e.ctrlKey, typing = e.target.closest?.('input:not([type=range]):not([type=checkbox]),textarea'); if (m && e.key.toLowerCase() === 's') { e.preventDefault(); publish(); } else if (m && !typing && e.key.toLowerCase() === 'z') { e.preventDefault(); e.shiftKey ? jump(next, past) : jump(past, next); } else if (m && !typing && e.key.toLowerCase() === 'y') { e.preventDefault(); jump(next, past); } else if (e.key === 'Escape') { if ($('.lib', box)) $('.lib', box).remove(); else if (open) { open = ''; paint(true); } else shut(); } });
 
   /* ---- who gets in ---- */

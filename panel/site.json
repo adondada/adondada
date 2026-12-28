@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 8,
+ "rev": 9,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -11,12 +11,13 @@
   },
   "shape": "arch",
   "type": true,
-  "place": "Greece",
+  "place": "GR",
   "views": true,
   "bio": [
    "✝️ Ｇｏｄ ｆｉｒｓｔ ✝️",
    " ℳ𝒶𝓇𝓇𝒾ℯ𝒹... 𝓉ℴ 𝓉𝒽𝒾𝓈 ℊ𝒶𝓂ℯ ",
-   "❶❸❸❼ ⑨①①⑨"
+   "❶❸❸❼ ⑨①①⑨",
+   "суета"
   ],
   "badges": [
    {
@@ -86,18 +87,6 @@
    "url": "https://adondada.com"
   },
   {
-   "id": "b2",
-   "type": "link",
-   "title": "GitHub",
-   "url": "https://github.com/adondada"
-  },
-  {
-   "id": "b3",
-   "type": "link",
-   "title": "TikTok",
-   "url": "https://tiktok.com/@alternativehacker"
-  },
-  {
    "id": "b4",
    "type": "feature",
    "title": "Launch for Your Farm",
@@ -111,6 +100,18 @@
    },
    "size_h": "",
    "pos": ""
+  },
+  {
+   "id": "b2",
+   "type": "link",
+   "title": "GitHub",
+   "url": "https://github.com/adondada"
+  },
+  {
+   "id": "b3",
+   "type": "link",
+   "title": "TikTok",
+   "url": "https://tiktok.com/@alternativehacker"
   },
   {
    "id": "b5",
@@ -199,6 +200,19 @@
     }
    ],
    "hide": true
+  },
+  {
+   "id": "negmhqp",
+   "type": "faq",
+   "title": "Questions",
+   "items": [
+    {
+     "id": "nv0esxn",
+     "label": "U want this page for your own links too?",
+     "text": "DM me on insta"
+    }
+   ],
+   "half": false
   }
  ],
  "music": {
@@ -288,5 +302,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798484976607
+ "at": 1798485217205
 }

@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 14,
+ "rev": 15,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -230,7 +230,7 @@
    "id": "nms66jm",
    "type": "text",
    "title": "Banned count",
-   "text": "1 PayPal\n10+ Reddit\nSkrill + Paysafe\nOld ID Revolut\n5+ insta/tiktok\n5+ telegram esims\n50+ Discord ",
+   "text": "1 PayPal\n10+ Reddit\nSkrill + Paysafe\nOld ID Revolut\n5+ insta/tiktok\n5+ telegram esims\n50+ Discord \nOld ID stripe/shopify ",
    "style": "",
    "align": ""
   }
@@ -326,5 +326,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798549142631
+ "at": 1798549203488
 }

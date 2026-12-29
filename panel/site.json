@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 15,
+ "rev": 16,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -232,7 +232,8 @@
    "title": "Banned count",
    "text": "1 PayPal\n10+ Reddit\nSkrill + Paysafe\nOld ID Revolut\n5+ insta/tiktok\n5+ telegram esims\n50+ Discord \nOld ID stripe/shopify ",
    "style": "",
-   "align": ""
+   "align": "",
+   "hide": true
   }
  ],
  "music": {
@@ -326,5 +327,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798549203488
+ "at": 1798549277678
 }

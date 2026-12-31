@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 16,
+ "rev": 17,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -210,7 +210,7 @@
    "type": "copy",
    "half": true,
    "title": "Add me on Discord",
-   "value": "alternativehacker",
+   "value": "0snus",
    "pull": "none"
   },
   {
@@ -327,5 +327,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798549277678
+ "at": 1798715864687
 }

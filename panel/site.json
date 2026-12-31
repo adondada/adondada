@@ -1,6 +1,6 @@
 {
  "v": 1,
- "rev": 17,
+ "rev": 18,
  "domain": "https://0sn.us",
  "profile": {
   "name": "adondada",
@@ -70,7 +70,7 @@
   {
    "id": "s5",
    "k": "discord",
-   "v": "alternativehacker"
+   "v": "0snus"
   },
   {
    "id": "s6",
@@ -327,5 +327,5 @@
    "t": "image/webp"
   }
  ],
- "at": 1798715864687
+ "at": 1798715880716
 }
